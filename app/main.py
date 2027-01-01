@@ -12,7 +12,7 @@ import pandas as pd
 from xgboost import XGBRegressor
 import xgboost as xgb
 
-YEAR = 2025
+YEAR = 2026
 
 # -------------------------
 # Create FastAPI app
