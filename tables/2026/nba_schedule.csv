@@ -496,15 +496,15 @@ Date,StartTime_ET,AwayTeam,AwayABV,AwayPTS,HomeTeam,HomeABV,HomePTS,is_OT,Arena,
 2026-12-30,9:00p,Philadelphia 76ers,PHI,117.0,Phoenix Suns,PHO,123.0,0,Mortgage Matchup Center,1,0,0,0,1
 2026-12-30,9:00p,New York Knicks,NYK,115.0,Utah Jazz,UTA,111.0,0,Delta Center,0,0,0,0,1
 2026-12-30,10:00p,Houston Rockets,HOU,105.0,Golden State Warriors,GSW,106.0,0,Chase Center,1,0,0,0,1
-2026-12-31,1:00p,San Antonio Spurs,SAS,,Charlotte Hornets,CHO,,0,Spectrum Center,0,0,0,0,0
-2026-12-31,3:00p,Milwaukee Bucks,MIL,,Atlanta Hawks,ATL,,0,State Farm Arena,0,0,0,0,0
-2026-12-31,3:00p,Los Angeles Clippers,LAC,,Cleveland Cavaliers,CLE,,0,Rocket Arena,0,0,0,0,0
-2026-12-31,3:00p,Orlando Magic,ORL,,Indiana Pacers,IND,,0,Gainbridge Fieldhouse,0,0,0,0,0
-2026-12-31,4:00p,Denver Nuggets,DEN,,Minnesota Timberwolves,MIN,,0,Target Center,0,0,0,0,0
-2026-12-31,6:00p,Brooklyn Nets,BRK,,Sacramento Kings,SAC,,0,Golden 1 Center,0,0,0,0,0
-2026-12-31,8:00p,Los Angeles Lakers,LAL,,New Orleans Pelicans,NOP,,0,Smoothie King Center,0,1,0,0,0
-2026-12-31,8:00p,Miami Heat,MIA,,Oklahoma City Thunder,OKC,,0,Paycom Center,0,0,0,0,0
-2026-12-31,9:00p,New York Knicks,NYK,,Phoenix Suns,PHO,,0,Mortgage Matchup Center,1,1,0,0,0
+2026-12-31,1:00p,San Antonio Spurs,SAS,115.0,Charlotte Hornets,CHO,93.0,0,Spectrum Center,0,0,0,0,1
+2026-12-31,3:00p,Milwaukee Bucks,MIL,111.0,Atlanta Hawks,ATL,128.0,0,State Farm Arena,0,0,0,0,1
+2026-12-31,3:00p,Los Angeles Clippers,LAC,123.0,Cleveland Cavaliers,CLE,135.0,0,Rocket Arena,0,0,0,0,1
+2026-12-31,3:00p,Orlando Magic,ORL,135.0,Indiana Pacers,IND,110.0,0,Gainbridge Fieldhouse,0,0,0,0,1
+2026-12-31,4:00p,Denver Nuggets,DEN,123.0,Minnesota Timberwolves,MIN,114.0,0,Target Center,0,0,0,0,1
+2026-12-31,6:00p,Brooklyn Nets,BRK,129.0,Sacramento Kings,SAC,105.0,0,Golden 1 Center,0,0,0,0,1
+2026-12-31,8:00p,Los Angeles Lakers,LAL,116.0,New Orleans Pelicans,NOP,111.0,0,Smoothie King Center,0,1,0,0,1
+2026-12-31,8:00p,Miami Heat,MIA,109.0,Oklahoma City Thunder,OKC,114.0,0,Paycom Center,0,0,0,0,1
+2026-12-31,9:00p,New York Knicks,NYK,102.0,Phoenix Suns,PHO,121.0,0,Mortgage Matchup Center,1,1,0,0,1
 2027-01-01,5:00p,San Antonio Spurs,SAS,,Washington Wizards,WAS,,0,Capital One Arena,1,0,0,0,0
 2027-01-01,7:30p,Orlando Magic,ORL,,Detroit Pistons,DET,,0,Little Caesars Arena,1,0,0,0,0
 2027-01-01,7:30p,Los Angeles Clippers,LAC,,Toronto Raptors,TOR,,0,Scotiabank Arena,1,0,0,0,0

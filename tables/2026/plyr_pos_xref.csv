@@ -4,16 +4,16 @@ ATL,Onyeka Okongwu,C
 ATL,Dyson Daniels,SF
 ATL,Luguentz Dort,PF
 ATL,Kingston Flemings,PG
-ATL,Aaron Wiggins,SG
 ATL,Zuby Ejiofor,PF
+ATL,Aaron Wiggins,SG
 ATL,Corey Kispert,SF
 ATL,Jalen Johnson,PF
 ATL,Jock Landale,C
 ATL,CJ McCollum,PG
 ATL,RayJ Dennis,PG
 ATL,Dorian Finney-Smith,PF
-ATL,Asa Newell,PF
 ATL,Jalen Wilson,PF
+ATL,Asa Newell,PF
 ATL,Rafael Castro,C
 ATL,Henri Veesaar,C
 ATL,Mouhamed Gueye,PF
@@ -54,14 +54,14 @@ BRK,Drake Powell,SG
 BRK,Ben Saraf,SG
 CHO,Naz Reid,C
 CHO,Christian Anderson Jr.,PG
-CHO,Ryan Kalkbrenner,C
 CHO,Sion James,SG
+CHO,Ryan Kalkbrenner,C
 CHO,Brandon Miller,SF
 CHO,Tidjane Salaun,PF
 CHO,Grayson Allen,SG
 CHO,Moussa Diabate,C
-CHO,Coby White,PG
 CHO,Dennis Schroder,PG
+CHO,Coby White,PG
 CHO,Royce O'Neale,SF
 CHO,Grant Williams,PF
 CHO,Hannes Steinbach,PF
@@ -131,12 +131,12 @@ DEN,Trevon Brazile,PF
 DEN,Tyus Jones,PG
 DEN,Ryan Nembhard,PG
 DEN,Julian Strawther,SG
+DEN,Bryce Hopkins,SF
 DEN,Spencer Jones,SF
 DEN,Alpha Diallo,SF
-DEN,Bryce Hopkins,SF
 DEN,DaRon Holmes,PF
-DEN,Derrick Jones Jr.,SF
 DEN,Kris Dunn,PG
+DEN,Derrick Jones Jr.,SF
 DEN,Cam Whitmore,SF
 DEN,Rui Hachimura,PF
 DET,Daniss Jenkins,PG
@@ -216,8 +216,8 @@ LAC,Kobe Sanders,SG
 LAC,Darius Garland,PG
 LAC,Max Strus,SF
 LAC,Isaiah Jackson,C
-LAC,Baba Miller,SF
 LAC,Gradey Dick,SG
+LAC,Baba Miller,SF
 LAC,Brandon Ingram,SF
 LAC,Cam Christie,SG
 LAC,Jalen Pickett,SG
@@ -229,11 +229,11 @@ LAC,Nicolas Batum,F-G
 LAC,Jordan Miller,SF
 LAC,Bradley Beal,SG
 LAL,Sandro Mamukelashvili,C
-LAL,Walker Kessler,C
 LAL,Collin Sexton,SG
 LAL,Jake LaRavia,PF
 LAL,Matisse Thybulle,SF
 LAL,Quentin Grimes,SG
+LAL,Walker Kessler,C
 LAL,Ziaire Williams,SF
 LAL,Austin Reaves,SG
 LAL,Luka Doncic,PG
@@ -266,18 +266,18 @@ MEM,GG Jackson II,PF
 MEM,Karim Lopez,SF
 MEM,Richie Saunders,SG
 MIA,Bam Adebayo,C
-MIA,Bobby Portis,PF
 MIA,Davion Mitchell,PG
 MIA,Klay Thompson,SF
+MIA,Bobby Portis,PF
 MIA,Giannis Antetokounmpo,PF
-MIA,Andrew Wiggins,SF
 MIA,Ryan Conwell,SG
+MIA,Andrew Wiggins,SF
 MIA,Pelle Larsson,SG
 MIA,Nikola Jovic,PF
 MIA,Myron Gardner,SF
 MIA,Tim Hardaway Jr.,SG
-MIA,Dru Smith,SG
 MIA,Simone Fontecchio,SF
+MIA,Dru Smith,SG
 MIA,Nick Richards,C
 MIA,Tre Donaldson,PG
 MIA,Keshad Johnson,SF
@@ -340,11 +340,11 @@ NYK,Jalen Brunson,PG
 NYK,Karl-Anthony Towns,C
 NYK,Landry Shamet,SG
 NYK,Josh Hart,SF
-NYK,OG Anunoby,PF
 NYK,Tyler Kolek,PG
+NYK,OG Anunoby,PF
 NYK,Jose Alvarado,PG
-NYK,Andre Drummond,C
 NYK,James Wiseman,C
+NYK,Andre Drummond,C
 NYK,Miles McBride,SG
 NYK,Pacome Dadiet,SG
 NYK,Jordan Clarkson,SG
@@ -376,9 +376,9 @@ ORL,Tristan Da Silva,SF
 ORL,Nikola Vucevic,C
 ORL,Anthony Black,PG
 ORL,Jevon Carter,PG
-ORL,Goga Bitadze,C
 ORL,Jamal Cain,SF
 ORL,Jalen Suggs,PG
+ORL,Goga Bitadze,C
 ORL,Franz Wagner,SF
 ORL,Jase Richardson,SG
 ORL,Alex Morales,PG
@@ -412,8 +412,8 @@ PHO,Ryan Dunn,SF
 PHO,Oso Ighodaro,C
 PHO,Jordan Goodwin,PG
 PHO,Collin Gillespie,PG
-PHO,Dillon Brooks,SF
 PHO,Luke Kennard,SG
+PHO,Dillon Brooks,SF
 PHO,Jamaree Bouyea,PG
 PHO,Rasheer Fleming,PF
 PHO,Koa Peat,PF
@@ -454,21 +454,21 @@ SAC,Gabe Vincent,PG
 SAC,Maxime Raynaud,C
 SAC,Alex Karaban,SF
 SAC,Jonathan Mogbo,PF
+SAC,Sean Pedulla,PG
 SAC,Ben Simmons,PG
 SAC,Killian Hayes,G
-SAC,Sean Pedulla,PG
 SAS,Julian Champagnie,SF
 SAS,Stephon Castle,SG
 SAS,Carter Bryant,PF
 SAS,Devin Vassell,SG
 SAS,Luke Kornet,C
 SAS,Victor Wembanyama,C
-SAS,Harrison Barnes,PF
 SAS,Dylan Harper,SG
+SAS,Harrison Barnes,PF
 SAS,Keldon Johnson,PF
 SAS,Jordan McLaughlin,PG
-SAS,De'Aaron Fox,PG
 SAS,Tarris Reed Jr.,C
+SAS,De'Aaron Fox,PG
 SAS,Ja'Kobi Gillespie,PG
 SAS,David Jones Garcia,SF
 SAS,Tobias Harris,PF
