@@ -66,436 +66,436 @@ Date,StartTime_ET,AwayTeam,AwayABV,AwayPTS,HomeTeam,HomeABV,HomePTS,is_OT,Arena,
 2026-10-28,8:00p,New York Knicks,NYK,133.0,Chicago Bulls,CHI,127.0,0,United Center,1,0,0,0,1
 2026-10-28,9:00p,San Antonio Spurs,SAS,117.0,Utah Jazz,UTA,111.0,1,Delta Center,1,0,0,0,1
 2026-10-28,9:30p,Oklahoma City Thunder,OKC,96.0,Dallas Mavericks,DAL,120.0,0,American Airlines Center,0,0,0,0,1
-2026-10-28,10:30p,Los Angeles Lakers,LAL,103.0,Los Angeles Clippers,LAC,87.0,0,Intuit Dome,1,0,0,0,0
-2026-10-29,8:00p,Cleveland Cavaliers,CLE,111.0,Atlanta Hawks,ATL,114.0,0,State Farm Arena,1,1,0,0,0
-2026-10-29,8:00p,Sacramento Kings,SAC,120.0,New Orleans Pelicans,NOP,132.0,0,Smoothie King Center,0,1,0,0,0
-2026-10-29,10:00p,Memphis Grizzlies,MEM,124.0,Portland Trail Blazers,POR,103.0,0,Moda Center,0,0,0,0,0
-2026-10-30,7:00p,Charlotte Hornets,CHO,79.0,Washington Wizards,WAS,95.0,0,Capital One Arena,0,0,1,0,0
-2026-10-30,7:30p,Chicago Bulls,CHI,111.0,Boston Celtics,BOS,125.0,0,TD Garden,0,0,1,0,0
-2026-10-30,7:30p,Detroit Pistons,DET,110.0,Brooklyn Nets,BRK,94.0,0,Barclays Center,0,0,1,0,0
-2026-10-30,7:30p,New York Knicks,NYK,93.0,Philadelphia 76ers,PHI,98.0,0,Xfinity Mobile Arena,0,0,1,0,0
-2026-10-30,7:30p,Orlando Magic,ORL,121.0,Toronto Raptors,TOR,114.0,0,Scotiabank Arena,0,0,1,0,0
-2026-10-30,8:00p,Houston Rockets,HOU,111.0,Dallas Mavericks,DAL,116.0,0,American Airlines Center,0,0,1,0,0
-2026-10-30,8:00p,Indiana Pacers,IND,125.0,Miami Heat,MIA,145.0,0,Kaseya Center,0,0,1,0,0
-2026-10-30,8:00p,Los Angeles Clippers,LAC,101.0,Minnesota Timberwolves,MIN,127.0,0,Target Center,0,0,1,0,0
-2026-10-30,10:00p,Los Angeles Lakers,LAL,95.0,Golden State Warriors,GSW,112.0,0,Chase Center,0,0,1,0,0
-2026-10-30,10:00p,Denver Nuggets,DEN,127.0,Phoenix Suns,PHO,120.0,0,Mortgage Matchup Center,0,0,1,0,0
-2026-10-31,3:00p,Portland Trail Blazers,POR,112.0,Utah Jazz,UTA,90.0,0,Delta Center,0,0,0,0,0
-2026-10-31,6:00p,Philadelphia 76ers,PHI,109.0,Charlotte Hornets,CHO,104.0,0,Spectrum Center,1,1,0,0,0
-2026-10-31,7:00p,Atlanta Hawks,ATL,99.0,New Orleans Pelicans,NOP,121.0,0,Smoothie King Center,0,0,0,0,0
-2026-10-31,8:00p,Sacramento Kings,SAC,105.0,Memphis Grizzlies,MEM,136.0,0,FedExForum,0,0,0,0,0
-2026-10-31,8:00p,Cleveland Cavaliers,CLE,136.0,Milwaukee Bucks,MIL,111.0,0,Fiserv Forum,0,0,0,0,0
-2026-10-31,8:00p,Minnesota Timberwolves,MIN,111.0,San Antonio Spurs,SAS,121.0,0,Frost Bank Center,1,0,0,0,0
-2026-10-31,8:30p,Oklahoma City Thunder,OKC,98.0,Houston Rockets,HOU,119.0,0,Toyota Center,0,1,0,0,0
-2026-11-01,3:30p,Boston Celtics,BOS,108.0,Orlando Magic,ORL,97.0,0,Kia Center,0,0,0,0,0
-2026-11-01,5:00p,Brooklyn Nets,BRK,98.0,Indiana Pacers,IND,90.0,0,Gainbridge Fieldhouse,0,0,0,0,0
-2026-11-01,8:30p,Los Angeles Clippers,LAC,112.0,Golden State Warriors,GSW,124.0,0,Chase Center,0,0,0,0,0
-2026-11-01,9:00p,Toronto Raptors,TOR,125.0,Los Angeles Lakers,LAL,131.0,0,Crypto.com Arena,0,0,0,0,0
-2026-11-02,7:00p,Oklahoma City Thunder,OKC,117.0,Cleveland Cavaliers,CLE,112.0,0,Rocket Arena,0,0,0,0,0
-2026-11-02,7:30p,Detroit Pistons,DET,124.0,Charlotte Hornets,CHO,91.0,0,Spectrum Center,0,0,0,0,0
-2026-11-02,7:30p,Atlanta Hawks,ATL,108.0,Indiana Pacers,IND,104.0,0,Gainbridge Fieldhouse,0,1,0,0,0
-2026-11-02,7:30p,Brooklyn Nets,BRK,90.0,New York Knicks,NYK,103.0,0,Madison Square Garden (IV),1,0,0,0,0
-2026-11-02,7:30p,Washington Wizards,WAS,103.0,Orlando Magic,ORL,94.0,0,Kia Center,0,1,0,0,0
-2026-11-02,7:30p,Chicago Bulls,CHI,107.0,Philadelphia 76ers,PHI,126.0,0,Xfinity Mobile Arena,0,0,0,0,0
-2026-11-02,8:00p,Sacramento Kings,SAC,115.0,Dallas Mavericks,DAL,100.0,0,American Airlines Center,0,0,0,0,0
-2026-11-02,8:00p,New Orleans Pelicans,NOP,135.0,Memphis Grizzlies,MEM,134.0,1,FedExForum,0,0,0,0,0
-2026-11-02,8:00p,Milwaukee Bucks,MIL,100.0,Minnesota Timberwolves,MIN,112.0,0,Target Center,0,0,0,0,0
-2026-11-02,8:30p,Boston Celtics,BOS,93.0,Houston Rockets,HOU,109.0,0,Toyota Center,1,0,0,0,0
-2026-11-02,8:30p,Utah Jazz,UTA,97.0,San Antonio Spurs,SAS,119.0,0,Frost Bank Center,0,0,0,0,0
-2026-11-02,9:00p,Portland Trail Blazers,POR,118.0,Denver Nuggets,DEN,110.0,0,Ball Arena,0,0,0,0,0
-2026-11-02,10:00p,Phoenix Suns,PHO,113.0,Golden State Warriors,GSW,116.0,0,Chase Center,0,1,0,0,0
-2026-11-02,10:00p,Toronto Raptors,TOR,125.0,Los Angeles Clippers,LAC,118.0,0,Intuit Dome,1,1,0,0,0
-2026-11-02,10:00p,Miami Heat,MIA,117.0,Los Angeles Lakers,LAL,138.0,0,Crypto.com Arena,0,1,0,0,0
-2026-11-04,7:00p,Philadelphia 76ers,PHI,112.0,Detroit Pistons,DET,106.0,0,Little Caesars Arena,0,0,0,0,0
-2026-11-04,7:00p,Atlanta Hawks,ATL,120.0,Washington Wizards,WAS,105.0,0,Capital One Arena,0,0,0,0,0
-2026-11-04,7:30p,Milwaukee Bucks,MIL,102.0,Boston Celtics,BOS,109.0,0,TD Garden,0,0,0,0,0
-2026-11-04,7:30p,Charlotte Hornets,CHO,104.0,Brooklyn Nets,BRK,114.0,0,Barclays Center,0,0,0,0,0
-2026-11-04,7:30p,Chicago Bulls,CHI,105.0,New York Knicks,NYK,135.0,0,Madison Square Garden (IV),0,0,0,0,0
-2026-11-04,8:00p,Indiana Pacers,IND,107.0,Memphis Grizzlies,MEM,103.0,0,FedExForum,0,0,0,0,0
-2026-11-04,8:00p,Utah Jazz,UTA,113.0,New Orleans Pelicans,NOP,120.0,1,Smoothie King Center,0,0,0,0,0
-2026-11-04,8:00p,Cleveland Cavaliers,CLE,116.0,Oklahoma City Thunder,OKC,124.0,0,Paycom Center,0,0,0,0,0
-2026-11-04,8:30p,Minnesota Timberwolves,MIN,117.0,Houston Rockets,HOU,107.0,0,Toyota Center,0,0,0,0,0
-2026-11-04,9:00p,Toronto Raptors,TOR,109.0,Denver Nuggets,DEN,128.0,0,Ball Arena,0,0,0,0,0
-2026-11-04,9:00p,Portland Trail Blazers,POR,132.0,Phoenix Suns,PHO,119.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-11-04,9:30p,Dallas Mavericks,DAL,111.0,San Antonio Spurs,SAS,112.0,0,Frost Bank Center,0,0,0,0,0
-2026-11-04,10:00p,Los Angeles Lakers,LAL,116.0,Sacramento Kings,SAC,103.0,0,Golden 1 Center,0,0,0,0,0
-2026-11-04,10:30p,Miami Heat,MIA,117.0,Los Angeles Clippers,LAC,116.0,1,Intuit Dome,0,0,0,0,0
-2026-11-05,9:00p,Orlando Magic,ORL,104.0,Phoenix Suns,PHO,117.0,0,Mortgage Matchup Center,0,1,0,0,0
-2026-11-05,10:00p,Miami Heat,MIA,100.0,Golden State Warriors,GSW,120.0,0,Chase Center,1,0,0,0,0
-2026-11-06,7:00p,Washington Wizards,WAS,132.0,Atlanta Hawks,ATL,139.0,0,State Farm Arena,0,0,1,0,0
-2026-11-06,7:00p,Boston Celtics,BOS,119.0,Charlotte Hornets,CHO,80.0,0,Spectrum Center,0,0,1,0,0
-2026-11-06,7:30p,Philadelphia 76ers,PHI,95.0,Cleveland Cavaliers,CLE,119.0,0,Rocket Arena,0,0,1,0,0
-2026-11-06,8:00p,Utah Jazz,UTA,100.0,Dallas Mavericks,DAL,112.0,0,American Airlines Center,0,0,1,0,0
-2026-11-06,8:00p,Oklahoma City Thunder,OKC,128.0,Memphis Grizzlies,MEM,97.0,0,FedExForum,0,0,1,0,0
-2026-11-06,8:00p,Toronto Raptors,TOR,121.0,Milwaukee Bucks,MIL,107.0,0,Fiserv Forum,0,0,1,0,0
-2026-11-06,8:00p,Minnesota Timberwolves,MIN,115.0,New Orleans Pelicans,NOP,109.0,0,Smoothie King Center,0,0,1,0,0
-2026-11-06,10:00p,Portland Trail Blazers,POR,118.0,Los Angeles Lakers,LAL,124.0,0,Crypto.com Arena,0,0,1,0,0
-2026-11-06,10:00p,San Antonio Spurs,SAS,124.0,Sacramento Kings,SAC,109.0,0,Golden 1 Center,0,0,1,0,0
-2026-11-07,5:00p,Denver Nuggets,DEN,114.0,Indiana Pacers,IND,102.0,0,Mexico City Arena,0,0,0,0,0
-2026-11-07,7:30p,Brooklyn Nets,BRK,121.0,Atlanta Hawks,ATL,124.0,0,State Farm Arena,0,1,0,0,0
-2026-11-07,8:00p,New York Knicks,NYK,109.0,Cleveland Cavaliers,CLE,97.0,0,Rocket Arena,0,1,0,0,0
-2026-11-07,8:00p,Washington Wizards,WAS,75.0,Oklahoma City Thunder,OKC,114.0,0,Paycom Center,1,1,0,0,0
-2026-11-07,8:30p,Orlando Magic,ORL,119.0,Golden State Warriors,GSW,126.0,1,Chase Center,0,0,0,0,0
-2026-11-07,9:00p,Houston Rockets,HOU,99.0,Phoenix Suns,PHO,102.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-11-07,10:00p,San Antonio Spurs,SAS,125.0,Portland Trail Blazers,POR,103.0,0,Moda Center,1,1,0,0,0
-2026-11-08,3:30p,Philadelphia 76ers,PHI,127.0,Chicago Bulls,CHI,121.0,0,United Center,0,0,0,0,0
-2026-11-08,6:00p,Los Angeles Lakers,LAL,121.0,Detroit Pistons,DET,116.0,0,Little Caesars Arena,0,0,0,0,0
-2026-11-08,7:00p,Utah Jazz,UTA,100.0,Minnesota Timberwolves,MIN,115.0,0,Target Center,0,0,0,0,0
-2026-11-08,7:30p,Brooklyn Nets,BRK,93.0,Dallas Mavericks,DAL,130.0,0,American Airlines Center,1,0,0,0,0
-2026-11-08,8:00p,Boston Celtics,BOS,117.0,Milwaukee Bucks,MIL,97.0,0,Fiserv Forum,0,0,0,0,0
-2026-11-08,9:00p,New Orleans Pelicans,NOP,123.0,Los Angeles Clippers,LAC,139.0,0,Intuit Dome,0,0,0,0,0
-2026-11-08,9:00p,Miami Heat,MIA,114.0,Sacramento Kings,SAC,108.0,0,Golden 1 Center,0,0,0,0,0
-2026-11-09,7:00p,Los Angeles Lakers,LAL,124.0,Atlanta Hawks,ATL,114.0,0,State Farm Arena,1,0,0,0,0
-2026-11-09,7:00p,Cleveland Cavaliers,CLE,112.0,Charlotte Hornets,CHO,124.0,0,Spectrum Center,0,0,0,0,0
-2026-11-09,7:00p,Washington Wizards,WAS,111.0,Detroit Pistons,DET,122.0,0,Little Caesars Arena,0,1,0,0,0
-2026-11-09,7:30p,Memphis Grizzlies,MEM,118.0,Toronto Raptors,TOR,102.0,0,Scotiabank Arena,0,0,0,0,0
-2026-11-09,8:00p,Indiana Pacers,IND,122.0,Dallas Mavericks,DAL,125.0,0,American Airlines Center,0,1,0,0,0
-2026-11-09,8:30p,Denver Nuggets,DEN,100.0,Houston Rockets,HOU,110.0,0,Toyota Center,0,0,0,0,0
-2026-11-09,9:00p,San Antonio Spurs,SAS,122.0,Phoenix Suns,PHO,96.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-11-09,10:00p,New Orleans Pelicans,NOP,87.0,Golden State Warriors,GSW,138.0,0,Chase Center,1,0,0,0,0
-2026-11-10,7:30p,Milwaukee Bucks,MIL,85.0,New York Knicks,NYK,117.0,0,Madison Square Garden (IV),0,0,0,0,0
-2026-11-10,8:00p,Boston Celtics,BOS,123.0,Philadelphia 76ers,PHI,101.0,0,Xfinity Mobile Arena,0,0,0,0,0
-2026-11-10,9:00p,Los Angeles Clippers,LAC,110.0,Phoenix Suns,PHO,133.0,0,Mortgage Matchup Center,0,1,0,0,0
-2026-11-10,9:00p,Miami Heat,MIA,115.0,Utah Jazz,UTA,109.0,0,Delta Center,0,0,0,0,0
-2026-11-10,10:00p,Orlando Magic,ORL,107.0,Sacramento Kings,SAC,100.0,0,Golden 1 Center,0,0,0,0,0
-2026-11-10,11:00p,Oklahoma City Thunder,OKC,103.0,Portland Trail Blazers,POR,123.0,0,Moda Center,0,0,0,0,0
-2026-11-11,7:00p,Washington Wizards,WAS,101.0,Indiana Pacers,IND,114.0,0,Gainbridge Fieldhouse,0,0,0,0,0
-2026-11-11,7:00p,Cleveland Cavaliers,CLE,115.0,New York Knicks,NYK,107.0,0,Madison Square Garden (IV),0,1,0,0,0
-2026-11-11,7:00p,Boston Celtics,BOS,98.0,Toronto Raptors,TOR,93.0,0,Scotiabank Arena,1,0,0,0,0
-2026-11-11,8:00p,San Antonio Spurs,SAS,124.0,Chicago Bulls,CHI,119.0,0,United Center,0,0,0,0,0
-2026-11-11,8:00p,Denver Nuggets,DEN,123.0,Memphis Grizzlies,MEM,118.0,0,FedExForum,0,0,0,0,0
-2026-11-11,8:00p,Los Angeles Lakers,LAL,123.0,Milwaukee Bucks,MIL,112.0,0,Fiserv Forum,0,1,0,0,0
-2026-11-11,8:00p,Brooklyn Nets,BRK,145.0,New Orleans Pelicans,NOP,111.0,0,Smoothie King Center,0,0,0,0,0
-2026-11-11,9:00p,Orlando Magic,ORL,123.0,Utah Jazz,UTA,108.0,0,Delta Center,1,1,0,0,0
-2026-11-11,9:30p,Golden State Warriors,GSW,108.0,Houston Rockets,HOU,115.0,0,Toyota Center,0,0,0,0,0
-2026-11-11,10:00p,Oklahoma City Thunder,OKC,108.0,Portland Trail Blazers,POR,118.0,0,Moda Center,1,1,0,0,0
-2026-11-12,7:00p,Toronto Raptors,TOR,112.0,Philadelphia 76ers,PHI,123.0,0,Xfinity Mobile Arena,1,0,0,0,0
-2026-11-12,7:00p,Detroit Pistons,DET,144.0,Washington Wizards,WAS,140.0,2,Capital One Arena,0,1,0,0,0
-2026-11-12,8:00p,Dallas Mavericks,DAL,94.0,Minnesota Timberwolves,MIN,133.0,0,Target Center,0,0,0,0,0
-2026-11-12,9:00p,Charlotte Hornets,CHO,96.0,Phoenix Suns,PHO,101.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-11-13,7:00p,New York Knicks,NYK,104.0,Indiana Pacers,IND,106.0,0,Gainbridge Fieldhouse,0,0,1,0,0
-2026-11-13,7:00p,Milwaukee Bucks,MIL,99.0,Orlando Magic,ORL,107.0,0,Kia Center,0,0,1,0,0
-2026-11-13,8:00p,Atlanta Hawks,ATL,117.0,Chicago Bulls,CHI,125.0,1,United Center,0,0,1,0,0
-2026-11-13,8:00p,Cleveland Cavaliers,CLE,121.0,Miami Heat,MIA,133.0,0,Kaseya Center,0,0,1,0,0
-2026-11-13,8:00p,Memphis Grizzlies,MEM,142.0,New Orleans Pelicans,NOP,111.0,0,Smoothie King Center,0,0,1,0,0
-2026-11-13,8:30p,Utah Jazz,UTA,118.0,Houston Rockets,HOU,125.0,0,Toyota Center,0,0,1,0,0
-2026-11-13,9:30p,Golden State Warriors,GSW,85.0,San Antonio Spurs,SAS,123.0,0,Frost Bank Center,0,0,1,0,0
-2026-11-13,10:00p,Portland Trail Blazers,POR,120.0,Sacramento Kings,SAC,107.0,0,Golden 1 Center,0,0,1,0,0
-2026-11-13,10:30p,Oklahoma City Thunder,OKC,112.0,Los Angeles Clippers,LAC,113.0,0,Intuit Dome,0,0,1,0,0
-2026-11-14,7:00p,Denver Nuggets,DEN,116.0,New Orleans Pelicans,NOP,108.0,0,Smoothie King Center,0,1,0,0,0
-2026-11-14,7:30p,Dallas Mavericks,DAL,117.0,Cleveland Cavaliers,CLE,127.0,0,Rocket Arena,0,1,0,0,0
-2026-11-14,8:00p,Brooklyn Nets,BRK,110.0,Memphis Grizzlies,MEM,129.0,0,FedExForum,0,1,0,0,0
-2026-11-14,8:00p,Detroit Pistons,DET,117.0,Miami Heat,MIA,137.0,0,Kaseya Center,0,1,0,0,0
-2026-11-14,8:00p,Chicago Bulls,CHI,117.0,Minnesota Timberwolves,MIN,106.0,0,Target Center,1,0,0,0,0
-2026-11-15,1:00p,Indiana Pacers,IND,124.0,Philadelphia 76ers,PHI,131.0,0,Xfinity Mobile Arena,0,0,0,0,0
-2026-11-15,4:00p,Los Angeles Lakers,LAL,131.0,Phoenix Suns,PHO,123.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-11-15,4:30p,Charlotte Hornets,CHO,105.0,Los Angeles Clippers,LAC,113.0,0,Intuit Dome,0,0,0,0,0
-2026-11-15,5:00p,San Antonio Spurs,SAS,110.0,Utah Jazz,UTA,102.0,0,Delta Center,0,0,0,0,0
-2026-11-15,6:00p,Dallas Mavericks,DAL,94.0,Boston Celtics,BOS,131.0,0,TD Garden,1,0,0,0,0
-2026-11-15,6:00p,New York Knicks,NYK,112.0,Toronto Raptors,TOR,108.0,1,Scotiabank Arena,0,0,0,0,0
-2026-11-15,7:00p,Houston Rockets,HOU,147.0,Washington Wizards,WAS,119.0,0,Capital One Arena,0,0,0,0,0
-2026-11-15,8:00p,Atlanta Hawks,ATL,113.0,Milwaukee Bucks,MIL,106.0,0,Fiserv Forum,0,0,0,0,0
-2026-11-15,9:00p,Oklahoma City Thunder,OKC,125.0,Sacramento Kings,SAC,103.0,0,Golden 1 Center,0,0,0,0,0
-2026-11-16,7:00p,Orlando Magic,ORL,115.0,Boston Celtics,BOS,105.0,0,TD Garden,0,1,0,0,0
-2026-11-16,7:00p,Chicago Bulls,CHI,115.0,Cleveland Cavaliers,CLE,126.0,0,Rocket Arena,0,0,0,0,0
-2026-11-16,7:00p,Memphis Grizzlies,MEM,136.0,Washington Wizards,WAS,120.0,0,Capital One Arena,0,1,0,0,0
-2026-11-16,7:30p,Philadelphia 76ers,PHI,135.0,Brooklyn Nets,BRK,123.0,0,Barclays Center,1,0,0,0,0
-2026-11-16,7:30p,Houston Rockets,HOU,110.0,Miami Heat,MIA,128.0,0,Kaseya Center,1,0,0,0,0
-2026-11-16,8:00p,Portland Trail Blazers,POR,98.0,Minnesota Timberwolves,MIN,106.0,0,Target Center,0,0,0,0,0
-2026-11-16,8:00p,Golden State Warriors,GSW,94.0,New Orleans Pelicans,NOP,115.0,0,Smoothie King Center,0,0,0,0,0
-2026-11-16,9:00p,Phoenix Suns,PHO,117.0,Denver Nuggets,DEN,105.0,0,Ball Arena,1,0,0,0,0
-2026-11-17,7:30p,New York Knicks,NYK,111.0,Toronto Raptors,TOR,102.0,0,Scotiabank Arena,0,0,0,0,0
-2026-11-17,8:00p,Portland Trail Blazers,POR,105.0,Minnesota Timberwolves,MIN,106.0,0,Target Center,1,1,0,0,0
-2026-11-17,8:00p,Detroit Pistons,DET,105.0,San Antonio Spurs,SAS,93.0,0,Frost Bank Center,0,0,0,0,0
-2026-11-17,10:30p,Utah Jazz,UTA,132.0,Los Angeles Clippers,LAC,107.0,0,Intuit Dome,0,0,0,0,0
-2026-11-17,11:00p,Charlotte Hornets,CHO,114.0,Los Angeles Lakers,LAL,118.0,1,Crypto.com Arena,0,0,0,0,0
-2026-11-18,7:00p,Memphis Grizzlies,MEM,124.0,Cleveland Cavaliers,CLE,121.0,0,Rocket Arena,0,0,0,0,0
-2026-11-18,7:00p,Houston Rockets,HOU,119.0,Indiana Pacers,IND,104.0,0,Gainbridge Fieldhouse,0,0,0,0,0
-2026-11-18,7:00p,Milwaukee Bucks,MIL,130.0,Miami Heat,MIA,137.0,0,Kaseya Center,0,0,0,0,0
-2026-11-18,7:00p,Philadelphia 76ers,PHI,121.0,Orlando Magic,ORL,116.0,0,Kia Center,0,0,0,0,0
-2026-11-18,7:30p,Chicago Bulls,CHI,137.0,Brooklyn Nets,BRK,107.0,0,Barclays Center,0,0,0,0,0
-2026-11-18,7:30p,Washington Wizards,WAS,103.0,Toronto Raptors,TOR,99.0,0,Scotiabank Arena,0,1,0,0,0
-2026-11-18,8:00p,Golden State Warriors,GSW,94.0,Dallas Mavericks,DAL,116.0,0,American Airlines Center,0,0,0,0,0
-2026-11-18,8:00p,Detroit Pistons,DET,122.0,New Orleans Pelicans,NOP,109.0,0,Smoothie King Center,1,0,0,0,0
-2026-11-18,8:00p,Atlanta Hawks,ATL,117.0,Oklahoma City Thunder,OKC,112.0,0,Paycom Center,0,0,0,0,0
-2026-11-18,9:30p,Boston Celtics,BOS,101.0,Denver Nuggets,DEN,105.0,0,Ball Arena,0,0,0,0,0
-2026-11-18,10:00p,Utah Jazz,UTA,109.0,Los Angeles Lakers,LAL,97.0,0,Crypto.com Arena,1,1,0,0,0
-2026-11-18,10:00p,Phoenix Suns,PHO,128.0,Sacramento Kings,SAC,107.0,0,Golden 1 Center,0,0,0,0,0
-2026-11-19,8:00p,Golden State Warriors,GSW,98.0,Memphis Grizzlies,MEM,126.0,0,FedExForum,1,1,0,0,0
-2026-11-19,8:00p,Portland Trail Blazers,POR,124.0,Milwaukee Bucks,MIL,114.0,0,Fiserv Forum,0,1,0,0,0
-2026-11-19,8:00p,New York Knicks,NYK,102.0,Minnesota Timberwolves,MIN,99.0,0,Target Center,0,0,0,0,0
-2026-11-19,8:00p,Los Angeles Clippers,LAC,112.0,San Antonio Spurs,SAS,124.0,0,Frost Bank Center,0,0,0,0,0
-2026-11-20,7:00p,Charlotte Hornets,CHO,97.0,Atlanta Hawks,ATL,111.0,0,State Farm Arena,0,0,1,0,0
-2026-11-20,7:30p,Orlando Magic,ORL,113.0,Brooklyn Nets,BRK,111.0,0,Barclays Center,0,0,1,0,0
-2026-11-20,7:30p,Indiana Pacers,IND,119.0,Cleveland Cavaliers,CLE,128.0,0,Rocket Arena,0,0,1,0,0
-2026-11-20,7:30p,Toronto Raptors,TOR,105.0,Detroit Pistons,DET,102.0,0,Little Caesars Arena,0,0,1,0,0
-2026-11-20,8:00p,Washington Wizards,WAS,98.0,Chicago Bulls,CHI,94.0,0,United Center,0,0,1,0,0
-2026-11-20,8:00p,New Orleans Pelicans,NOP,120.0,Oklahoma City Thunder,OKC,126.0,0,Paycom Center,0,0,1,0,0
-2026-11-20,9:30p,Phoenix Suns,PHO,111.0,Utah Jazz,UTA,101.0,0,Delta Center,0,0,1,0,0
-2026-11-20,10:00p,Houston Rockets,HOU,124.0,Denver Nuggets,DEN,133.0,0,Ball Arena,0,0,1,0,0
-2026-11-20,10:00p,Sacramento Kings,SAC,104.0,Los Angeles Lakers,LAL,106.0,0,Crypto.com Arena,0,0,1,0,0
-2026-11-21,1:00p,Milwaukee Bucks,MIL,129.0,Philadelphia 76ers,PHI,132.0,0,Xfinity Mobile Arena,0,0,0,0,0
-2026-11-21,7:30p,Portland Trail Blazers,POR,96.0,New York Knicks,NYK,97.0,0,Madison Square Garden (IV),0,0,0,0,0
-2026-11-21,8:00p,Los Angeles Clippers,LAC,100.0,Dallas Mavericks,DAL,110.0,0,American Airlines Center,0,0,0,0,0
-2026-11-21,8:00p,Memphis Grizzlies,MEM,95.0,Minnesota Timberwolves,MIN,104.0,0,Target Center,0,0,0,0,0
-2026-11-21,8:00p,New Orleans Pelicans,NOP,91.0,San Antonio Spurs,SAS,114.0,0,Frost Bank Center,1,0,0,0,0
-2026-11-21,10:00p,Boston Celtics,BOS,96.0,Sacramento Kings,SAC,97.0,0,Golden 1 Center,0,1,0,0,0
-2026-11-22,3:30p,Detroit Pistons,DET,97.0,Atlanta Hawks,ATL,107.0,0,State Farm Arena,0,0,0,0,0
-2026-11-22,6:00p,Oklahoma City Thunder,OKC,113.0,Miami Heat,MIA,123.0,0,Kaseya Center,0,0,0,0,0
-2026-11-22,7:00p,Denver Nuggets,DEN,151.0,Chicago Bulls,CHI,145.0,1,United Center,0,0,0,0,0
-2026-11-22,7:00p,Dallas Mavericks,DAL,116.0,Utah Jazz,UTA,114.0,0,Delta Center,1,0,0,0,0
-2026-11-22,7:00p,Orlando Magic,ORL,96.0,Washington Wizards,WAS,116.0,0,Capital One Arena,0,0,0,0,0
-2026-11-22,8:00p,Indiana Pacers,IND,106.0,New York Knicks,NYK,113.0,0,Madison Square Garden (IV),0,1,0,0,0
-2026-11-22,8:30p,Boston Celtics,BOS,87.0,Golden State Warriors,GSW,88.0,0,Chase Center,1,0,0,0,0
-2026-11-23,7:00p,Memphis Grizzlies,MEM,117.0,Charlotte Hornets,CHO,111.0,0,Spectrum Center,0,0,0,0,0
-2026-11-23,7:00p,Portland Trail Blazers,POR,128.0,Philadelphia 76ers,PHI,111.0,0,Xfinity Mobile Arena,0,0,0,0,0
-2026-11-23,7:30p,Oklahoma City Thunder,OKC,120.0,Indiana Pacers,IND,125.0,0,Gainbridge Fieldhouse,1,1,0,0,0
-2026-11-23,7:30p,Brooklyn Nets,BRK,116.0,Minnesota Timberwolves,MIN,142.0,0,Target Center,0,0,0,0,0
-2026-11-23,7:30p,Milwaukee Bucks,MIL,116.0,Toronto Raptors,TOR,111.0,0,Scotiabank Arena,0,0,0,0,0
-2026-11-23,8:00p,Cleveland Cavaliers,CLE,108.0,Chicago Bulls,CHI,122.0,0,United Center,0,1,0,0,0
-2026-11-23,8:00p,Phoenix Suns,PHO,123.0,New Orleans Pelicans,NOP,119.0,1,Smoothie King Center,0,0,0,0,0
-2026-11-23,8:30p,Los Angeles Clippers,LAC,104.0,Houston Rockets,HOU,116.0,0,Toyota Center,0,0,0,0,0
-2026-11-23,10:00p,Utah Jazz,UTA,94.0,Los Angeles Lakers,LAL,109.0,0,Crypto.com Arena,1,0,0,0,0
-2026-11-23,10:00p,San Antonio Spurs,SAS,123.0,Sacramento Kings,SAC,107.0,0,Golden 1 Center,0,0,0,0,0
-2026-11-24,7:00p,Detroit Pistons,DET,104.0,Orlando Magic,ORL,86.0,0,Kia Center,0,0,1,0,0
-2026-11-24,8:00p,Boston Celtics,BOS,131.0,Washington Wizards,WAS,116.0,0,Capital One Arena,0,0,1,0,0
-2026-11-24,10:00p,Dallas Mavericks,DAL,120.0,Denver Nuggets,DEN,101.0,0,Ball Arena,0,0,1,0,0
-2026-11-25,5:00p,Miami Heat,MIA,104.0,Philadelphia 76ers,PHI,111.0,0,Xfinity Mobile Arena,0,0,1,0,0
-2026-11-25,7:00p,Chicago Bulls,CHI,107.0,Charlotte Hornets,CHO,105.0,0,Spectrum Center,0,0,1,0,0
-2026-11-25,7:30p,Cleveland Cavaliers,CLE,102.0,New York Knicks,NYK,121.0,0,Madison Square Garden (IV),0,0,1,0,0
-2026-11-25,7:30p,Minnesota Timberwolves,MIN,113.0,Oklahoma City Thunder,OKC,106.0,0,Paycom Center,0,0,1,0,0
-2026-11-25,8:00p,Los Angeles Clippers,LAC,97.0,Memphis Grizzlies,MEM,115.0,0,FedExForum,0,0,1,0,0
-2026-11-25,8:00p,Brooklyn Nets,BRK,104.0,Milwaukee Bucks,MIL,97.0,0,Fiserv Forum,0,0,1,0,0
-2026-11-25,8:30p,Phoenix Suns,PHO,104.0,Houston Rockets,HOU,116.0,0,Toyota Center,0,0,1,0,0
-2026-11-25,10:00p,Sacramento Kings,SAC,110.0,Golden State Warriors,GSW,129.0,0,Chase Center,0,0,1,0,0
-2026-11-25,10:00p,San Antonio Spurs,SAS,111.0,Portland Trail Blazers,POR,116.0,0,Moda Center,0,0,1,0,0
-2026-11-27,7:00p,Miami Heat,MIA,108.0,New York Knicks,NYK,105.0,0,Madison Square Garden (IV),0,0,1,0,0
-2026-11-27,7:30p,Milwaukee Bucks,MIL,98.0,Detroit Pistons,DET,113.0,0,Little Caesars Arena,0,0,1,0,0
-2026-11-27,7:30p,Philadelphia 76ers,PHI,111.0,Indiana Pacers,IND,87.0,0,Gainbridge Fieldhouse,0,0,1,0,0
-2026-11-27,7:30p,Brooklyn Nets,BRK,100.0,Toronto Raptors,TOR,124.0,0,Scotiabank Arena,0,0,1,0,0
-2026-11-27,8:00p,Atlanta Hawks,ATL,87.0,Boston Celtics,BOS,86.0,0,TD Garden,0,0,1,0,0
-2026-11-27,8:30p,Memphis Grizzlies,MEM,114.0,Minnesota Timberwolves,MIN,109.0,0,Target Center,0,0,1,0,0
-2026-11-27,9:00p,Dallas Mavericks,DAL,113.0,Phoenix Suns,PHO,109.0,0,Mortgage Matchup Center,0,0,1,0,0
-2026-11-27,9:30p,New Orleans Pelicans,NOP,105.0,Los Angeles Clippers,LAC,104.0,0,Intuit Dome,0,0,1,0,0
-2026-11-27,9:30p,Golden State Warriors,GSW,94.0,Portland Trail Blazers,POR,116.0,0,Moda Center,0,0,1,0,0
-2026-11-27,9:30p,Los Angeles Lakers,LAL,96.0,San Antonio Spurs,SAS,99.0,0,Frost Bank Center,0,0,1,0,0
-2026-11-27,9:30p,Denver Nuggets,DEN,120.0,Utah Jazz,UTA,107.0,0,Delta Center,0,0,1,0,0
-2026-11-28,5:00p,Orlando Magic,ORL,116.0,Washington Wizards,WAS,91.0,0,Capital One Arena,0,0,0,0,0
-2026-11-28,6:00p,Brooklyn Nets,BRK,118.0,Charlotte Hornets,CHO,116.0,0,Spectrum Center,1,0,0,0,0
-2026-11-28,8:00p,Indiana Pacers,IND,107.0,Chicago Bulls,CHI,108.0,0,United Center,1,0,0,0,0
-2026-11-28,8:00p,Oklahoma City Thunder,OKC,111.0,Milwaukee Bucks,MIL,119.0,0,Fiserv Forum,0,1,0,0,0
-2026-11-28,8:30p,Philadelphia 76ers,PHI,93.0,Houston Rockets,HOU,131.0,0,Toyota Center,1,0,0,0,0
-2026-11-29,3:30p,Miami Heat,MIA,124.0,Cleveland Cavaliers,CLE,119.0,0,Rocket Arena,0,0,0,0,0
-2026-11-29,4:00p,Los Angeles Lakers,LAL,103.0,Memphis Grizzlies,MEM,95.0,0,FedExForum,0,0,0,0,0
-2026-11-29,4:00p,Boston Celtics,BOS,105.0,San Antonio Spurs,SAS,126.0,0,Frost Bank Center,0,0,0,0,0
-2026-11-29,5:00p,Phoenix Suns,PHO,105.0,Utah Jazz,UTA,112.0,0,Delta Center,0,0,0,0,0
-2026-11-29,6:00p,Orlando Magic,ORL,108.0,Detroit Pistons,DET,101.0,0,Little Caesars Arena,1,0,0,0,0
-2026-11-29,6:00p,Atlanta Hawks,ATL,132.0,New York Knicks,NYK,108.0,0,Madison Square Garden (IV),0,0,0,0,0
-2026-11-29,6:00p,New Orleans Pelicans,NOP,109.0,Portland Trail Blazers,POR,112.0,0,Moda Center,0,0,0,0,0
-2026-11-29,6:00p,Denver Nuggets,DEN,105.0,Toronto Raptors,TOR,118.0,0,Scotiabank Arena,0,0,0,0,0
-2026-11-29,8:30p,Los Angeles Clippers,LAC,103.0,Golden State Warriors,GSW,105.0,0,Chase Center,0,0,0,0,0
-2026-11-29,9:00p,Minnesota Timberwolves,MIN,116.0,Sacramento Kings,SAC,98.0,0,Golden 1 Center,0,0,0,0,0
-2026-11-30,7:00p,Washington Wizards,WAS,103.0,Charlotte Hornets,CHO,115.0,0,Spectrum Center,0,0,0,0,0
-2026-11-30,7:00p,Denver Nuggets,DEN,99.0,Detroit Pistons,DET,112.0,0,Little Caesars Arena,1,1,0,0,0
-2026-11-30,7:30p,Oklahoma City Thunder,OKC,109.0,Brooklyn Nets,BRK,101.0,0,Barclays Center,0,0,0,0,0
-2026-11-30,7:30p,Los Angeles Lakers,LAL,105.0,Houston Rockets,HOU,110.0,0,Toyota Center,1,0,0,0,0
-2026-11-30,8:00p,Boston Celtics,BOS,125.0,Dallas Mavericks,DAL,101.0,0,American Airlines Center,1,0,0,0,0
-2026-11-30,8:00p,San Antonio Spurs,SAS,125.0,Milwaukee Bucks,MIL,132.0,0,Fiserv Forum,1,0,0,0,0
-2026-11-30,10:00p,New Orleans Pelicans,NOP,113.0,Sacramento Kings,SAC,105.0,0,Golden 1 Center,1,1,0,0,0
-2026-12-01,7:00p,Indiana Pacers,IND,124.0,Cleveland Cavaliers,CLE,107.0,0,Rocket Arena,0,0,0,0,0
-2026-12-01,7:00p,Memphis Grizzlies,MEM,97.0,Philadelphia 76ers,PHI,103.0,0,Xfinity Mobile Arena,0,0,0,0,0
-2026-12-01,7:30p,Atlanta Hawks,ATL,100.0,Miami Heat,MIA,105.0,0,Kaseya Center,0,0,0,0,0
-2026-12-01,8:00p,New York Knicks,NYK,117.0,Chicago Bulls,CHI,123.0,0,United Center,0,0,0,0,0
-2026-12-01,8:30p,Toronto Raptors,TOR,114.0,Houston Rockets,HOU,119.0,0,Toyota Center,0,1,0,0,0
-2026-12-01,9:00p,Los Angeles Clippers,LAC,104.0,Phoenix Suns,PHO,94.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-12-01,10:00p,Utah Jazz,UTA,114.0,Golden State Warriors,GSW,110.0,0,Chase Center,0,0,0,0,0
-2026-12-01,11:00p,Minnesota Timberwolves,MIN,113.0,Portland Trail Blazers,POR,104.0,0,Moda Center,0,0,0,0,0
-2026-12-02,7:00p,Memphis Grizzlies,MEM,89.0,Detroit Pistons,DET,97.0,0,Little Caesars Arena,1,0,0,0,0
-2026-12-02,7:00p,Denver Nuggets,DEN,103.0,Philadelphia 76ers,PHI,119.0,0,Xfinity Mobile Arena,0,1,0,0,0
-2026-12-02,7:30p,Charlotte Hornets,CHO,99.0,Boston Celtics,BOS,105.0,0,TD Garden,0,0,0,0,0
-2026-12-02,8:00p,Indiana Pacers,IND,127.0,Atlanta Hawks,ATL,119.0,0,State Farm Arena,1,1,0,0,0
-2026-12-02,8:00p,Orlando Magic,ORL,104.0,Dallas Mavericks,DAL,96.0,0,American Airlines Center,0,0,0,0,0
-2026-12-02,8:00p,New York Knicks,NYK,103.0,Milwaukee Bucks,MIL,114.0,0,Fiserv Forum,1,0,0,0,0
-2026-12-02,8:00p,Los Angeles Lakers,LAL,129.0,New Orleans Pelicans,NOP,123.0,0,Smoothie King Center,0,0,0,0,0
-2026-12-02,8:00p,Brooklyn Nets,BRK,119.0,Oklahoma City Thunder,OKC,111.0,0,Paycom Center,0,0,0,0,0
-2026-12-02,8:00p,Toronto Raptors,TOR,109.0,San Antonio Spurs,SAS,120.0,0,Frost Bank Center,1,0,0,0,0
-2026-12-02,9:00p,Sacramento Kings,SAC,101.0,Phoenix Suns,PHO,116.0,0,Mortgage Matchup Center,0,1,0,0,0
-2026-12-02,10:30p,Minnesota Timberwolves,MIN,124.0,Los Angeles Clippers,LAC,122.0,0,Intuit Dome,1,1,0,0,0
-2026-12-03,7:30p,Washington Wizards,WAS,121.0,Miami Heat,MIA,125.0,0,Kaseya Center,0,0,0,0,0
-2026-12-03,8:00p,Cleveland Cavaliers,CLE,116.0,Chicago Bulls,CHI,104.0,0,United Center,0,0,0,0,0
-2026-12-03,10:00p,Utah Jazz,UTA,109.0,Portland Trail Blazers,POR,118.0,0,Moda Center,0,0,0,0,0
-2026-12-04,7:00p,Philadelphia 76ers,PHI,98.0,Atlanta Hawks,ATL,107.0,0,State Farm Arena,0,0,1,0,0
-2026-12-04,9:30p,San Antonio Spurs,SAS,129.0,Dallas Mavericks,DAL,122.0,0,American Airlines Center,0,0,1,0,0
-2026-12-05,7:30p,Boston Celtics,BOS,117.0,Detroit Pistons,DET,103.0,0,Little Caesars Arena,0,0,1,0,0
-2026-12-05,10:00p,Memphis Grizzlies,MEM,102.0,Portland Trail Blazers,POR,88.0,0,Moda Center,0,0,1,0,0
-2026-12-06,3:30p,Phoenix Suns,PHO,110.0,Houston Rockets,HOU,121.0,0,Toyota Center,0,0,0,0,0
-2026-12-06,5:00p,Milwaukee Bucks,MIL,109.0,Utah Jazz,UTA,136.0,0,Delta Center,0,0,0,0,0
-2026-12-06,6:00p,Orlando Magic,ORL,118.0,Cleveland Cavaliers,CLE,105.0,0,Rocket Arena,0,0,0,0,0
-2026-12-06,6:00p,Washington Wizards,WAS,115.0,New York Knicks,NYK,112.0,0,Madison Square Garden (IV),0,0,0,0,0
-2026-12-06,7:00p,Los Angeles Clippers,LAC,104.0,Minnesota Timberwolves,MIN,105.0,0,Target Center,0,0,0,0,0
-2026-12-06,7:00p,Los Angeles Lakers,LAL,117.0,Oklahoma City Thunder,OKC,113.0,0,Paycom Center,0,0,0,0,0
-2026-12-06,9:00p,Sacramento Kings,SAC,102.0,Denver Nuggets,DEN,115.0,0,Ball Arena,0,0,0,0,0
-2026-12-07,7:00p,Miami Heat,MIA,110.0,Indiana Pacers,IND,138.0,0,Gainbridge Fieldhouse,0,0,0,0,0
-2026-12-07,7:30p,Charlotte Hornets,CHO,111.0,Toronto Raptors,TOR,117.0,0,Scotiabank Arena,0,0,0,0,0
-2026-12-07,8:00p,Brooklyn Nets,BRK,118.0,Chicago Bulls,CHI,91.0,0,United Center,0,0,0,0,0
-2026-12-07,8:00p,Golden State Warriors,GSW,120.0,New Orleans Pelicans,NOP,119.0,0,Smoothie King Center,0,0,0,0,0
-2026-12-08,7:00p,Boston Celtics,BOS,111.0,Atlanta Hawks,ATL,97.0,0,State Farm Arena,0,0,1,0,0
-2026-12-08,9:30p,San Antonio Spurs,SAS,109.0,Memphis Grizzlies,MEM,91.0,0,FedExForum,0,0,1,0,0
-2026-12-10,7:00p,New York Knicks,NYK,114.0,Charlotte Hornets,CHO,103.0,0,Spectrum Center,0,0,0,0,0
-2026-12-10,7:00p,Chicago Bulls,CHI,106.0,Orlando Magic,ORL,101.0,0,Kia Center,0,0,0,0,0
-2026-12-10,7:00p,Detroit Pistons,DET,110.0,Philadelphia 76ers,PHI,93.0,0,Xfinity Mobile Arena,0,0,0,0,0
-2026-12-10,7:00p,Indiana Pacers,IND,105.0,Washington Wizards,WAS,106.0,0,Capital One Arena,0,0,0,0,0
-2026-12-10,7:30p,New Orleans Pelicans,NOP,116.0,Brooklyn Nets,BRK,121.0,1,Barclays Center,0,0,0,0,0
-2026-12-10,7:30p,Cleveland Cavaliers,CLE,89.0,Miami Heat,MIA,139.0,0,Kaseya Center,0,0,0,0,0
-2026-12-10,8:00p,Portland Trail Blazers,POR,95.0,Dallas Mavericks,DAL,129.0,0,American Airlines Center,0,0,0,0,0
-2026-12-10,8:00p,Toronto Raptors,TOR,130.0,Milwaukee Bucks,MIL,119.0,0,Fiserv Forum,0,0,0,0,0
-2026-12-10,9:00p,Oklahoma City Thunder,OKC,123.0,Phoenix Suns,PHO,104.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-12-10,10:00p,Denver Nuggets,DEN,117.0,Golden State Warriors,GSW,142.0,0,Chase Center,0,0,0,0,0
-2026-12-10,10:00p,Utah Jazz,UTA,120.0,Los Angeles Lakers,LAL,119.0,0,Crypto.com Arena,0,0,0,0,0
-2026-12-10,10:00p,Minnesota Timberwolves,MIN,106.0,Sacramento Kings,SAC,109.0,0,Golden 1 Center,0,0,0,0,0
-2026-12-10,10:30p,Houston Rockets,HOU,127.0,Los Angeles Clippers,LAC,113.0,0,Intuit Dome,0,0,0,0,0
-2026-12-11,8:00p,San Antonio Spurs,SAS,84.0,Boston Celtics,BOS,94.0,0,Hinkle Fieldhouse,0,0,1,0,0
-2026-12-12,5:00p,Milwaukee Bucks,MIL,103.0,Memphis Grizzlies,MEM,136.0,0,FedExForum,0,0,0,0,0
-2026-12-12,7:00p,Charlotte Hornets,CHO,96.0,Washington Wizards,WAS,90.0,0,Capital One Arena,0,0,0,0,0
-2026-12-12,7:30p,Orlando Magic,ORL,118.0,Philadelphia 76ers,PHI,100.0,0,Xfinity Mobile Arena,0,0,0,0,0
-2026-12-12,8:00p,Golden State Warriors,GSW,116.0,Cleveland Cavaliers,CLE,106.0,0,Rocket Arena,0,0,0,0,0
-2026-12-12,8:30p,New York Knicks,NYK,98.0,Miami Heat,MIA,104.0,0,Kaseya Center,0,0,0,0,0
-2026-12-12,9:00p,Minnesota Timberwolves,MIN,131.0,Phoenix Suns,PHO,119.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-12-12,9:30p,Denver Nuggets,DEN,137.0,Utah Jazz,UTA,123.0,0,Delta Center,0,0,0,0,0
-2026-12-12,10:00p,Atlanta Hawks,ATL,121.0,Portland Trail Blazers,POR,114.0,0,Moda Center,0,0,0,0,0
-2026-12-13,3:00p,Boston Celtics,BOS,115.0,Brooklyn Nets,BRK,105.0,0,Barclays Center,0,0,0,0,0
-2026-12-13,3:30p,Toronto Raptors,TOR,110.0,Oklahoma City Thunder,OKC,116.0,0,Paycom Center,0,0,0,0,0
-2026-12-13,5:00p,Detroit Pistons,DET,108.0,Indiana Pacers,IND,122.0,0,Gainbridge Fieldhouse,0,0,0,0,0
-2026-12-13,6:00p,Houston Rockets,HOU,107.0,Chicago Bulls,CHI,115.0,0,United Center,0,0,0,0,0
-2026-12-13,7:00p,Los Angeles Clippers,LAC,106.0,San Antonio Spurs,SAS,111.0,1,Frost Bank Center,0,0,0,0,0
-2026-12-13,9:00p,New Orleans Pelicans,NOP,122.0,Sacramento Kings,SAC,110.0,0,Golden 1 Center,0,0,0,0,0
-2026-12-14,7:00p,Toronto Raptors,TOR,99.0,Charlotte Hornets,CHO,110.0,0,Spectrum Center,1,0,0,0,0
-2026-12-14,7:00p,Brooklyn Nets,BRK,108.0,Detroit Pistons,DET,106.0,0,Little Caesars Arena,1,1,0,0,0
-2026-12-14,7:00p,Philadelphia 76ers,PHI,101.0,Orlando Magic,ORL,133.0,0,Kia Center,0,0,0,0,0
-2026-12-14,7:30p,Washington Wizards,WAS,103.0,Boston Celtics,BOS,134.0,0,TD Garden,0,1,0,0,0
-2026-12-14,8:00p,Miami Heat,MIA,125.0,Chicago Bulls,CHI,120.0,0,United Center,0,1,0,0,0
-2026-12-14,8:00p,Milwaukee Bucks,MIL,104.0,Dallas Mavericks,DAL,119.0,0,American Airlines Center,0,0,0,0,0
-2026-12-14,8:00p,Golden State Warriors,GSW,129.0,Memphis Grizzlies,MEM,135.0,0,FedExForum,0,0,0,0,0
-2026-12-14,8:30p,New York Knicks,NYK,113.0,Houston Rockets,HOU,107.0,0,Toyota Center,0,1,0,0,0
-2026-12-14,9:00p,Atlanta Hawks,ATL,106.0,Phoenix Suns,PHO,124.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-12-14,9:00p,Minnesota Timberwolves,MIN,119.0,Utah Jazz,UTA,115.0,0,Delta Center,0,0,0,0,0
-2026-12-14,10:00p,New Orleans Pelicans,NOP,103.0,Los Angeles Lakers,LAL,111.0,0,Crypto.com Arena,1,0,0,0,0
-2026-12-15,8:00p,San Antonio Spurs,SAS,117.0,Cleveland Cavaliers,CLE,113.0,0,Rocket Arena,0,0,0,0,0
-2026-12-15,11:00p,Denver Nuggets,DEN,120.0,Portland Trail Blazers,POR,111.0,0,Moda Center,0,0,0,0,0
-2026-12-16,7:00p,Washington Wizards,WAS,114.0,Boston Celtics,BOS,119.0,0,TD Garden,0,0,0,0,0
-2026-12-16,7:00p,Los Angeles Clippers,LAC,86.0,Charlotte Hornets,CHO,109.0,0,Spectrum Center,0,0,0,0,0
-2026-12-16,7:00p,Phoenix Suns,PHO,120.0,Detroit Pistons,DET,108.0,0,Little Caesars Arena,0,0,0,0,0
-2026-12-16,7:00p,Golden State Warriors,GSW,106.0,Indiana Pacers,IND,129.0,0,Gainbridge Fieldhouse,0,0,0,0,0
-2026-12-16,7:00p,Cleveland Cavaliers,CLE,130.0,Orlando Magic,ORL,112.0,0,Kia Center,1,0,0,0,0
-2026-12-16,7:30p,Dallas Mavericks,DAL,124.0,Brooklyn Nets,BRK,118.0,0,Barclays Center,0,0,0,0,0
-2026-12-16,7:30p,San Antonio Spurs,SAS,106.0,Toronto Raptors,TOR,93.0,0,Scotiabank Arena,1,0,0,0,0
-2026-12-16,8:00p,Utah Jazz,UTA,96.0,Chicago Bulls,CHI,131.0,0,United Center,0,0,0,0,0
-2026-12-16,8:00p,Miami Heat,MIA,106.0,Memphis Grizzlies,MEM,113.0,0,FedExForum,0,0,0,0,0
-2026-12-16,8:00p,New York Knicks,NYK,114.0,New Orleans Pelicans,NOP,113.0,0,Smoothie King Center,0,0,0,0,0
-2026-12-16,8:00p,Sacramento Kings,SAC,102.0,Oklahoma City Thunder,OKC,113.0,0,Paycom Center,0,0,0,0,0
-2026-12-16,8:30p,Milwaukee Bucks,MIL,111.0,Houston Rockets,HOU,122.0,0,Toyota Center,0,0,0,0,0
-2026-12-16,9:30p,Los Angeles Lakers,LAL,121.0,Minnesota Timberwolves,MIN,118.0,0,Target Center,0,0,0,0,0
-2026-12-17,7:00p,Portland Trail Blazers,POR,108.0,Indiana Pacers,IND,100.0,0,Gainbridge Fieldhouse,0,1,0,0,0
-2026-12-17,7:00p,Dallas Mavericks,DAL,108.0,Philadelphia 76ers,PHI,111.0,0,Xfinity Mobile Arena,1,0,0,0,0
-2026-12-17,9:00p,Atlanta Hawks,ATL,122.0,Denver Nuggets,DEN,115.0,0,Ball Arena,0,0,0,0,0
-2026-12-18,7:00p,Oklahoma City Thunder,OKC,109.0,Charlotte Hornets,CHO,121.0,0,Spectrum Center,0,0,0,0,0
-2026-12-18,7:00p,Golden State Warriors,GSW,112.0,Toronto Raptors,TOR,115.0,0,Scotiabank Arena,0,0,0,0,0
-2026-12-18,7:00p,New York Knicks,NYK,105.0,Washington Wizards,WAS,108.0,0,Capital One Arena,0,0,0,0,0
-2026-12-18,7:30p,Utah Jazz,UTA,129.0,Boston Celtics,BOS,144.0,0,TD Garden,0,0,0,0,0
-2026-12-18,7:30p,Orlando Magic,ORL,101.0,Brooklyn Nets,BRK,97.0,0,Barclays Center,0,0,0,0,0
-2026-12-18,7:30p,Cleveland Cavaliers,CLE,109.0,Detroit Pistons,DET,118.0,0,Little Caesars Arena,0,0,0,0,0
-2026-12-18,8:00p,Houston Rockets,HOU,131.0,Memphis Grizzlies,MEM,104.0,0,FedExForum,0,0,0,0,0
-2026-12-18,8:00p,Los Angeles Clippers,LAC,106.0,Miami Heat,MIA,117.0,0,Kaseya Center,0,0,0,0,0
-2026-12-18,8:00p,Phoenix Suns,PHO,119.0,Milwaukee Bucks,MIL,113.0,0,Fiserv Forum,0,0,0,0,0
-2026-12-18,8:00p,Los Angeles Lakers,LAL,131.0,Minnesota Timberwolves,MIN,116.0,0,Target Center,0,0,0,0,0
-2026-12-18,8:00p,Sacramento Kings,SAC,123.0,New Orleans Pelicans,NOP,112.0,0,Smoothie King Center,0,0,0,0,0
-2026-12-18,8:00p,Chicago Bulls,CHI,111.0,San Antonio Spurs,SAS,107.0,0,Frost Bank Center,0,0,0,0,0
-2026-12-19,6:00p,Portland Trail Blazers,POR,119.0,Charlotte Hornets,CHO,108.0,1,Spectrum Center,0,1,0,0,0
-2026-12-19,7:00p,Orlando Magic,ORL,91.0,Atlanta Hawks,ATL,99.0,0,State Farm Arena,1,0,0,0,0
-2026-12-19,8:00p,Chicago Bulls,CHI,107.0,Dallas Mavericks,DAL,128.0,0,American Airlines Center,1,0,0,0,0
-2026-12-19,9:00p,Los Angeles Lakers,LAL,114.0,Denver Nuggets,DEN,106.0,0,Ball Arena,1,0,0,0,0
-2026-12-20,3:00p,Washington Wizards,WAS,102.0,Brooklyn Nets,BRK,105.0,0,Barclays Center,0,0,0,0,0
-2026-12-20,3:30p,Houston Rockets,HOU,106.0,Toronto Raptors,TOR,108.0,0,Scotiabank Arena,0,0,0,0,0
-2026-12-20,4:00p,Phoenix Suns,PHO,105.0,Memphis Grizzlies,MEM,96.0,0,FedExForum,0,0,0,0,0
-2026-12-20,6:00p,Utah Jazz,UTA,115.0,Cleveland Cavaliers,CLE,119.0,0,Rocket Arena,0,0,0,0,0
-2026-12-20,6:00p,Sacramento Kings,SAC,107.0,Miami Heat,MIA,119.0,0,Kaseya Center,0,0,0,0,0
-2026-12-20,7:00p,Oklahoma City Thunder,OKC,120.0,Atlanta Hawks,ATL,110.0,0,State Farm Arena,0,1,0,0,0
-2026-12-20,7:00p,San Antonio Spurs,SAS,109.0,New Orleans Pelicans,NOP,96.0,0,Smoothie King Center,0,0,0,0,0
-2026-12-20,8:00p,Detroit Pistons,DET,115.0,Boston Celtics,BOS,118.0,0,TD Garden,0,0,0,0,0
-2026-12-20,8:00p,Golden State Warriors,GSW,116.0,Milwaukee Bucks,MIL,101.0,0,Fiserv Forum,0,0,0,0,0
-2026-12-20,10:00p,Indiana Pacers,IND,132.0,Los Angeles Clippers,LAC,124.0,0,Intuit Dome,0,0,0,0,0
-2026-12-21,7:00p,Philadelphia 76ers,PHI,96.0,Charlotte Hornets,CHO,107.0,0,Spectrum Center,0,0,0,0,0
-2026-12-21,7:00p,New York Knicks,NYK,100.0,Cleveland Cavaliers,CLE,107.0,0,Rocket Arena,0,1,0,0,0
-2026-12-21,7:00p,Sacramento Kings,SAC,103.0,Orlando Magic,ORL,136.0,0,Kia Center,1,0,0,0,0
-2026-12-21,7:30p,Portland Trail Blazers,POR,95.0,Brooklyn Nets,BRK,112.0,0,Barclays Center,0,1,0,0,0
-2026-12-21,7:30p,Chicago Bulls,CHI,122.0,Miami Heat,MIA,128.0,0,Kaseya Center,0,1,0,0,0
-2026-12-21,8:00p,Phoenix Suns,PHO,119.0,Minnesota Timberwolves,MIN,113.0,0,Target Center,1,0,0,0,0
-2026-12-21,8:00p,Memphis Grizzlies,MEM,102.0,New Orleans Pelicans,NOP,90.0,0,Smoothie King Center,1,1,0,0,0
-2026-12-21,8:00p,Milwaukee Bucks,MIL,103.0,San Antonio Spurs,SAS,118.0,0,Frost Bank Center,1,1,0,0,0
-2026-12-21,10:00p,Indiana Pacers,IND,108.0,Los Angeles Lakers,LAL,109.0,0,Crypto.com Arena,1,0,0,0,0
-2026-12-21,10:30p,Denver Nuggets,DEN,126.0,Los Angeles Clippers,LAC,88.0,0,Intuit Dome,0,1,0,0,0
-2026-12-22,7:00p,Toronto Raptors,TOR,102.0,Washington Wizards,WAS,109.0,0,Capital One Arena,0,0,0,0,0
-2026-12-22,8:00p,Detroit Pistons,DET,127.0,Oklahoma City Thunder,OKC,117.0,0,Paycom Center,0,0,0,0,0
-2026-12-22,10:30p,Dallas Mavericks,DAL,128.0,Golden State Warriors,GSW,118.0,0,Chase Center,0,0,0,0,0
-2026-12-23,7:00p,Detroit Pistons,DET,102.0,Atlanta Hawks,ATL,129.0,0,State Farm Arena,1,0,0,0,0
-2026-12-23,7:00p,Charlotte Hornets,CHO,129.0,Orlando Magic,ORL,114.0,0,Kia Center,0,0,0,0,0
-2026-12-23,7:00p,Cleveland Cavaliers,CLE,125.0,Washington Wizards,WAS,112.0,0,Capital One Arena,0,1,0,0,0
-2026-12-23,7:30p,Portland Trail Blazers,POR,104.0,Boston Celtics,BOS,107.0,1,TD Garden,0,0,0,0,0
-2026-12-23,7:30p,San Antonio Spurs,SAS,94.0,Brooklyn Nets,BRK,90.0,0,Barclays Center,0,0,0,0,0
-2026-12-23,7:30p,Chicago Bulls,CHI,143.0,Miami Heat,MIA,110.0,0,Kaseya Center,0,0,0,0,0
-2026-12-23,7:30p,Utah Jazz,UTA,127.0,New York Knicks,NYK,114.0,0,Madison Square Garden (IV),0,0,0,0,0
-2026-12-23,7:30p,Houston Rockets,HOU,124.0,Philadelphia 76ers,PHI,97.0,0,Xfinity Mobile Arena,0,0,0,0,0
-2026-12-23,8:00p,Toronto Raptors,TOR,104.0,Memphis Grizzlies,MEM,141.0,0,FedExForum,1,0,0,0,0
-2026-12-23,8:00p,Minnesota Timberwolves,MIN,104.0,Milwaukee Bucks,MIL,96.0,0,Fiserv Forum,0,0,0,0,0
-2026-12-23,8:00p,Oklahoma City Thunder,OKC,108.0,New Orleans Pelicans,NOP,98.0,0,Smoothie King Center,1,0,0,0,0
-2026-12-23,9:00p,Indiana Pacers,IND,111.0,Phoenix Suns,PHO,82.0,0,Mortgage Matchup Center,0,0,0,0,0
-2026-12-23,10:00p,Denver Nuggets,DEN,132.0,Los Angeles Lakers,LAL,110.0,0,Crypto.com Arena,0,0,0,0,0
-2026-12-23,10:00p,Dallas Mavericks,DAL,117.0,Sacramento Kings,SAC,111.0,0,Golden 1 Center,1,0,0,0,0
-2026-12-23,10:30p,Golden State Warriors,GSW,109.0,Los Angeles Clippers,LAC,114.0,0,Intuit Dome,1,0,0,0,0
-2026-12-25,12:00p,San Antonio Spurs,SAS,93.0,New York Knicks,NYK,91.0,0,Madison Square Garden (IV),0,0,0,0,0
-2026-12-25,2:30p,Miami Heat,MIA,85.0,Boston Celtics,BOS,131.0,0,TD Garden,0,0,0,0,0
-2026-12-25,5:00p,Philadelphia 76ers,PHI,126.0,Los Angeles Lakers,LAL,104.0,0,Crypto.com Arena,0,0,0,0,0
-2026-12-25,8:00p,Oklahoma City Thunder,OKC,114.0,Minnesota Timberwolves,MIN,107.0,0,Target Center,0,0,0,0,0
-2026-12-25,10:30p,Denver Nuggets,DEN,116.0,Golden State Warriors,GSW,108.0,0,Chase Center,0,0,0,0,0
-2026-12-26,1:00p,Portland Trail Blazers,POR,113.0,Washington Wizards,WAS,123.0,0,Capital One Arena,0,0,0,0,0
-2026-12-26,3:30p,Charlotte Hornets,CHO,111.0,Atlanta Hawks,ATL,107.0,0,State Farm Arena,0,0,0,0,0
-2026-12-26,5:00p,Indiana Pacers,IND,118.0,Utah Jazz,UTA,114.0,0,Delta Center,0,0,0,0,0
-2026-12-26,6:00p,New Orleans Pelicans,NOP,110.0,Brooklyn Nets,BRK,113.0,0,Barclays Center,0,0,0,0,0
-2026-12-26,7:00p,Toronto Raptors,TOR,84.0,Orlando Magic,ORL,94.0,0,Kia Center,0,0,0,0,0
-2026-12-26,8:00p,Detroit Pistons,DET,115.0,Chicago Bulls,CHI,106.0,0,United Center,0,0,0,0,0
-2026-12-26,8:00p,Phoenix Suns,PHO,109.0,Dallas Mavericks,DAL,117.0,0,American Airlines Center,0,0,0,0,0
-2026-12-26,10:30p,Memphis Grizzlies,MEM,122.0,Los Angeles Clippers,LAC,100.0,0,Intuit Dome,0,0,0,0,0
-2026-12-27,3:30p,Oklahoma City Thunder,OKC,119.0,Houston Rockets,HOU,102.0,0,Toyota Center,0,0,0,0,0
-2026-12-27,6:00p,Washington Wizards,WAS,104.0,Cleveland Cavaliers,CLE,123.0,0,Rocket Arena,1,0,0,0,0
-2026-12-27,6:00p,Charlotte Hornets,CHO,129.0,Miami Heat,MIA,123.0,0,Kaseya Center,1,0,0,0,0
-2026-12-27,6:00p,Brooklyn Nets,BRK,106.0,New York Knicks,NYK,115.0,0,Madison Square Garden (IV),1,0,0,0,0
-2026-12-27,6:00p,Milwaukee Bucks,MIL,92.0,Orlando Magic,ORL,113.0,0,Kia Center,0,1,0,0,0
-2026-12-27,6:00p,Utah Jazz,UTA,122.0,Sacramento Kings,SAC,117.0,0,Golden 1 Center,1,0,0,0,0
-2026-12-27,7:00p,Portland Trail Blazers,POR,97.0,Detroit Pistons,DET,104.0,0,Little Caesars Arena,1,1,0,0,0
-2026-12-27,7:00p,Atlanta Hawks,ATL,96.0,San Antonio Spurs,SAS,132.0,0,Frost Bank Center,1,0,0,0,0
-2026-12-27,8:00p,Indiana Pacers,IND,102.0,Denver Nuggets,DEN,125.0,0,Ball Arena,1,0,0,0,0
-2026-12-27,8:30p,Minnesota Timberwolves,MIN,104.0,Golden State Warriors,GSW,105.0,0,Chase Center,0,0,0,0,0
-2026-12-27,9:00p,Philadelphia 76ers,PHI,119.0,Los Angeles Clippers,LAC,117.0,0,Intuit Dome,0,1,0,0,0
-2026-12-27,9:00p,Memphis Grizzlies,MEM,98.0,Los Angeles Lakers,LAL,110.0,0,Crypto.com Arena,1,0,0,0,0
-2026-12-28,7:30p,New Orleans Pelicans,NOP,95.0,Toronto Raptors,TOR,108.0,0,Scotiabank Arena,0,0,0,0,0
-2026-12-28,8:00p,Cleveland Cavaliers,CLE,120.0,Boston Celtics,BOS,134.0,0,TD Garden,1,0,0,0,0
-2026-12-28,9:00p,Golden State Warriors,GSW,107.0,Phoenix Suns,PHO,110.0,0,Mortgage Matchup Center,1,0,0,0,0
-2026-12-28,10:30p,Minnesota Timberwolves,MIN,113.0,Denver Nuggets,DEN,101.0,0,Ball Arena,1,1,0,0,0
-2026-12-29,7:00p,Chicago Bulls,CHI,111.0,Atlanta Hawks,ATL,112.0,0,State Farm Arena,0,0,0,0,0
-2026-12-29,7:00p,Orlando Magic,ORL,79.0,Charlotte Hornets,CHO,102.0,0,Spectrum Center,0,0,0,0,0
-2026-12-29,7:00p,Los Angeles Clippers,LAC,118.0,Indiana Pacers,IND,120.0,0,Gainbridge Fieldhouse,0,0,0,0,0
-2026-12-29,8:00p,Miami Heat,MIA,99.0,Dallas Mavericks,DAL,115.0,0,American Airlines Center,0,0,0,0,0
-2026-12-29,8:00p,San Antonio Spurs,SAS,123.0,Memphis Grizzlies,MEM,104.0,0,FedExForum,0,0,0,0,0
-2026-12-29,8:00p,Milwaukee Bucks,MIL,104.0,Oklahoma City Thunder,OKC,116.0,0,Paycom Center,0,0,0,0,0
-2026-12-29,10:00p,Brooklyn Nets,BRK,118.0,Portland Trail Blazers,POR,132.0,0,Moda Center,0,0,0,0,0
-2026-12-29,10:00p,Philadelphia 76ers,PHI,128.0,Sacramento Kings,SAC,85.0,0,Golden 1 Center,0,0,0,0,0
-2026-12-29,10:30p,Houston Rockets,HOU,113.0,Los Angeles Lakers,LAL,131.0,0,Crypto.com Arena,0,0,0,0,0
-2026-12-30,7:00p,New Orleans Pelicans,NOP,97.0,Detroit Pistons,DET,115.0,0,Little Caesars Arena,0,0,0,0,0
-2026-12-30,7:30p,Washington Wizards,WAS,100.0,Toronto Raptors,TOR,113.0,0,Scotiabank Arena,0,0,0,0,0
-2026-12-30,8:00p,Boston Celtics,BOS,115.0,Chicago Bulls,CHI,100.0,0,United Center,0,1,0,0,0
-2026-12-30,9:00p,Philadelphia 76ers,PHI,117.0,Phoenix Suns,PHO,123.0,0,Mortgage Matchup Center,1,0,0,0,0
-2026-12-30,9:00p,New York Knicks,NYK,115.0,Utah Jazz,UTA,111.0,0,Delta Center,0,0,0,0,0
-2026-12-30,10:00p,Houston Rockets,HOU,105.0,Golden State Warriors,GSW,106.0,0,Chase Center,1,0,0,0,0
+2026-10-28,10:30p,Los Angeles Lakers,LAL,103.0,Los Angeles Clippers,LAC,87.0,0,Intuit Dome,1,0,0,0,1
+2026-10-29,8:00p,Cleveland Cavaliers,CLE,111.0,Atlanta Hawks,ATL,114.0,0,State Farm Arena,1,1,0,0,1
+2026-10-29,8:00p,Sacramento Kings,SAC,120.0,New Orleans Pelicans,NOP,132.0,0,Smoothie King Center,0,1,0,0,1
+2026-10-29,10:00p,Memphis Grizzlies,MEM,124.0,Portland Trail Blazers,POR,103.0,0,Moda Center,0,0,0,0,1
+2026-10-30,7:00p,Charlotte Hornets,CHO,79.0,Washington Wizards,WAS,95.0,0,Capital One Arena,0,0,1,0,1
+2026-10-30,7:30p,Chicago Bulls,CHI,111.0,Boston Celtics,BOS,125.0,0,TD Garden,0,0,1,0,1
+2026-10-30,7:30p,Detroit Pistons,DET,110.0,Brooklyn Nets,BRK,94.0,0,Barclays Center,0,0,1,0,1
+2026-10-30,7:30p,New York Knicks,NYK,93.0,Philadelphia 76ers,PHI,98.0,0,Xfinity Mobile Arena,0,0,1,0,1
+2026-10-30,7:30p,Orlando Magic,ORL,121.0,Toronto Raptors,TOR,114.0,0,Scotiabank Arena,0,0,1,0,1
+2026-10-30,8:00p,Houston Rockets,HOU,111.0,Dallas Mavericks,DAL,116.0,0,American Airlines Center,0,0,1,0,1
+2026-10-30,8:00p,Indiana Pacers,IND,125.0,Miami Heat,MIA,145.0,0,Kaseya Center,0,0,1,0,1
+2026-10-30,8:00p,Los Angeles Clippers,LAC,101.0,Minnesota Timberwolves,MIN,127.0,0,Target Center,0,0,1,0,1
+2026-10-30,10:00p,Los Angeles Lakers,LAL,95.0,Golden State Warriors,GSW,112.0,0,Chase Center,0,0,1,0,1
+2026-10-30,10:00p,Denver Nuggets,DEN,127.0,Phoenix Suns,PHO,120.0,0,Mortgage Matchup Center,0,0,1,0,1
+2026-10-31,3:00p,Portland Trail Blazers,POR,112.0,Utah Jazz,UTA,90.0,0,Delta Center,0,0,0,0,1
+2026-10-31,6:00p,Philadelphia 76ers,PHI,109.0,Charlotte Hornets,CHO,104.0,0,Spectrum Center,1,1,0,0,1
+2026-10-31,7:00p,Atlanta Hawks,ATL,99.0,New Orleans Pelicans,NOP,121.0,0,Smoothie King Center,0,0,0,0,1
+2026-10-31,8:00p,Sacramento Kings,SAC,105.0,Memphis Grizzlies,MEM,136.0,0,FedExForum,0,0,0,0,1
+2026-10-31,8:00p,Cleveland Cavaliers,CLE,136.0,Milwaukee Bucks,MIL,111.0,0,Fiserv Forum,0,0,0,0,1
+2026-10-31,8:00p,Minnesota Timberwolves,MIN,111.0,San Antonio Spurs,SAS,121.0,0,Frost Bank Center,1,0,0,0,1
+2026-10-31,8:30p,Oklahoma City Thunder,OKC,98.0,Houston Rockets,HOU,119.0,0,Toyota Center,0,1,0,0,1
+2026-11-01,3:30p,Boston Celtics,BOS,108.0,Orlando Magic,ORL,97.0,0,Kia Center,0,0,0,0,1
+2026-11-01,5:00p,Brooklyn Nets,BRK,98.0,Indiana Pacers,IND,90.0,0,Gainbridge Fieldhouse,0,0,0,0,1
+2026-11-01,8:30p,Los Angeles Clippers,LAC,112.0,Golden State Warriors,GSW,124.0,0,Chase Center,0,0,0,0,1
+2026-11-01,9:00p,Toronto Raptors,TOR,125.0,Los Angeles Lakers,LAL,131.0,0,Crypto.com Arena,0,0,0,0,1
+2026-11-02,7:00p,Oklahoma City Thunder,OKC,117.0,Cleveland Cavaliers,CLE,112.0,0,Rocket Arena,0,0,0,0,1
+2026-11-02,7:30p,Detroit Pistons,DET,124.0,Charlotte Hornets,CHO,91.0,0,Spectrum Center,0,0,0,0,1
+2026-11-02,7:30p,Atlanta Hawks,ATL,108.0,Indiana Pacers,IND,104.0,0,Gainbridge Fieldhouse,0,1,0,0,1
+2026-11-02,7:30p,Brooklyn Nets,BRK,90.0,New York Knicks,NYK,103.0,0,Madison Square Garden (IV),1,0,0,0,1
+2026-11-02,7:30p,Washington Wizards,WAS,103.0,Orlando Magic,ORL,94.0,0,Kia Center,0,1,0,0,1
+2026-11-02,7:30p,Chicago Bulls,CHI,107.0,Philadelphia 76ers,PHI,126.0,0,Xfinity Mobile Arena,0,0,0,0,1
+2026-11-02,8:00p,Sacramento Kings,SAC,115.0,Dallas Mavericks,DAL,100.0,0,American Airlines Center,0,0,0,0,1
+2026-11-02,8:00p,New Orleans Pelicans,NOP,135.0,Memphis Grizzlies,MEM,134.0,1,FedExForum,0,0,0,0,1
+2026-11-02,8:00p,Milwaukee Bucks,MIL,100.0,Minnesota Timberwolves,MIN,112.0,0,Target Center,0,0,0,0,1
+2026-11-02,8:30p,Boston Celtics,BOS,93.0,Houston Rockets,HOU,109.0,0,Toyota Center,1,0,0,0,1
+2026-11-02,8:30p,Utah Jazz,UTA,97.0,San Antonio Spurs,SAS,119.0,0,Frost Bank Center,0,0,0,0,1
+2026-11-02,9:00p,Portland Trail Blazers,POR,118.0,Denver Nuggets,DEN,110.0,0,Ball Arena,0,0,0,0,1
+2026-11-02,10:00p,Phoenix Suns,PHO,113.0,Golden State Warriors,GSW,116.0,0,Chase Center,0,1,0,0,1
+2026-11-02,10:00p,Toronto Raptors,TOR,125.0,Los Angeles Clippers,LAC,118.0,0,Intuit Dome,1,1,0,0,1
+2026-11-02,10:00p,Miami Heat,MIA,117.0,Los Angeles Lakers,LAL,138.0,0,Crypto.com Arena,0,1,0,0,1
+2026-11-04,7:00p,Philadelphia 76ers,PHI,112.0,Detroit Pistons,DET,106.0,0,Little Caesars Arena,0,0,0,0,1
+2026-11-04,7:00p,Atlanta Hawks,ATL,120.0,Washington Wizards,WAS,105.0,0,Capital One Arena,0,0,0,0,1
+2026-11-04,7:30p,Milwaukee Bucks,MIL,102.0,Boston Celtics,BOS,109.0,0,TD Garden,0,0,0,0,1
+2026-11-04,7:30p,Charlotte Hornets,CHO,104.0,Brooklyn Nets,BRK,114.0,0,Barclays Center,0,0,0,0,1
+2026-11-04,7:30p,Chicago Bulls,CHI,105.0,New York Knicks,NYK,135.0,0,Madison Square Garden (IV),0,0,0,0,1
+2026-11-04,8:00p,Indiana Pacers,IND,107.0,Memphis Grizzlies,MEM,103.0,0,FedExForum,0,0,0,0,1
+2026-11-04,8:00p,Utah Jazz,UTA,113.0,New Orleans Pelicans,NOP,120.0,1,Smoothie King Center,0,0,0,0,1
+2026-11-04,8:00p,Cleveland Cavaliers,CLE,116.0,Oklahoma City Thunder,OKC,124.0,0,Paycom Center,0,0,0,0,1
+2026-11-04,8:30p,Minnesota Timberwolves,MIN,117.0,Houston Rockets,HOU,107.0,0,Toyota Center,0,0,0,0,1
+2026-11-04,9:00p,Toronto Raptors,TOR,109.0,Denver Nuggets,DEN,128.0,0,Ball Arena,0,0,0,0,1
+2026-11-04,9:00p,Portland Trail Blazers,POR,132.0,Phoenix Suns,PHO,119.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-11-04,9:30p,Dallas Mavericks,DAL,111.0,San Antonio Spurs,SAS,112.0,0,Frost Bank Center,0,0,0,0,1
+2026-11-04,10:00p,Los Angeles Lakers,LAL,116.0,Sacramento Kings,SAC,103.0,0,Golden 1 Center,0,0,0,0,1
+2026-11-04,10:30p,Miami Heat,MIA,117.0,Los Angeles Clippers,LAC,116.0,1,Intuit Dome,0,0,0,0,1
+2026-11-05,9:00p,Orlando Magic,ORL,104.0,Phoenix Suns,PHO,117.0,0,Mortgage Matchup Center,0,1,0,0,1
+2026-11-05,10:00p,Miami Heat,MIA,100.0,Golden State Warriors,GSW,120.0,0,Chase Center,1,0,0,0,1
+2026-11-06,7:00p,Washington Wizards,WAS,132.0,Atlanta Hawks,ATL,139.0,0,State Farm Arena,0,0,1,0,1
+2026-11-06,7:00p,Boston Celtics,BOS,119.0,Charlotte Hornets,CHO,80.0,0,Spectrum Center,0,0,1,0,1
+2026-11-06,7:30p,Philadelphia 76ers,PHI,95.0,Cleveland Cavaliers,CLE,119.0,0,Rocket Arena,0,0,1,0,1
+2026-11-06,8:00p,Utah Jazz,UTA,100.0,Dallas Mavericks,DAL,112.0,0,American Airlines Center,0,0,1,0,1
+2026-11-06,8:00p,Oklahoma City Thunder,OKC,128.0,Memphis Grizzlies,MEM,97.0,0,FedExForum,0,0,1,0,1
+2026-11-06,8:00p,Toronto Raptors,TOR,121.0,Milwaukee Bucks,MIL,107.0,0,Fiserv Forum,0,0,1,0,1
+2026-11-06,8:00p,Minnesota Timberwolves,MIN,115.0,New Orleans Pelicans,NOP,109.0,0,Smoothie King Center,0,0,1,0,1
+2026-11-06,10:00p,Portland Trail Blazers,POR,118.0,Los Angeles Lakers,LAL,124.0,0,Crypto.com Arena,0,0,1,0,1
+2026-11-06,10:00p,San Antonio Spurs,SAS,124.0,Sacramento Kings,SAC,109.0,0,Golden 1 Center,0,0,1,0,1
+2026-11-07,5:00p,Denver Nuggets,DEN,114.0,Indiana Pacers,IND,102.0,0,Mexico City Arena,0,0,0,0,1
+2026-11-07,7:30p,Brooklyn Nets,BRK,121.0,Atlanta Hawks,ATL,124.0,0,State Farm Arena,0,1,0,0,1
+2026-11-07,8:00p,New York Knicks,NYK,109.0,Cleveland Cavaliers,CLE,97.0,0,Rocket Arena,0,1,0,0,1
+2026-11-07,8:00p,Washington Wizards,WAS,75.0,Oklahoma City Thunder,OKC,114.0,0,Paycom Center,1,1,0,0,1
+2026-11-07,8:30p,Orlando Magic,ORL,119.0,Golden State Warriors,GSW,126.0,1,Chase Center,0,0,0,0,1
+2026-11-07,9:00p,Houston Rockets,HOU,99.0,Phoenix Suns,PHO,102.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-11-07,10:00p,San Antonio Spurs,SAS,125.0,Portland Trail Blazers,POR,103.0,0,Moda Center,1,1,0,0,1
+2026-11-08,3:30p,Philadelphia 76ers,PHI,127.0,Chicago Bulls,CHI,121.0,0,United Center,0,0,0,0,1
+2026-11-08,6:00p,Los Angeles Lakers,LAL,121.0,Detroit Pistons,DET,116.0,0,Little Caesars Arena,0,0,0,0,1
+2026-11-08,7:00p,Utah Jazz,UTA,100.0,Minnesota Timberwolves,MIN,115.0,0,Target Center,0,0,0,0,1
+2026-11-08,7:30p,Brooklyn Nets,BRK,93.0,Dallas Mavericks,DAL,130.0,0,American Airlines Center,1,0,0,0,1
+2026-11-08,8:00p,Boston Celtics,BOS,117.0,Milwaukee Bucks,MIL,97.0,0,Fiserv Forum,0,0,0,0,1
+2026-11-08,9:00p,New Orleans Pelicans,NOP,123.0,Los Angeles Clippers,LAC,139.0,0,Intuit Dome,0,0,0,0,1
+2026-11-08,9:00p,Miami Heat,MIA,114.0,Sacramento Kings,SAC,108.0,0,Golden 1 Center,0,0,0,0,1
+2026-11-09,7:00p,Los Angeles Lakers,LAL,124.0,Atlanta Hawks,ATL,114.0,0,State Farm Arena,1,0,0,0,1
+2026-11-09,7:00p,Cleveland Cavaliers,CLE,112.0,Charlotte Hornets,CHO,124.0,0,Spectrum Center,0,0,0,0,1
+2026-11-09,7:00p,Washington Wizards,WAS,111.0,Detroit Pistons,DET,122.0,0,Little Caesars Arena,0,1,0,0,1
+2026-11-09,7:30p,Memphis Grizzlies,MEM,118.0,Toronto Raptors,TOR,102.0,0,Scotiabank Arena,0,0,0,0,1
+2026-11-09,8:00p,Indiana Pacers,IND,122.0,Dallas Mavericks,DAL,125.0,0,American Airlines Center,0,1,0,0,1
+2026-11-09,8:30p,Denver Nuggets,DEN,100.0,Houston Rockets,HOU,110.0,0,Toyota Center,0,0,0,0,1
+2026-11-09,9:00p,San Antonio Spurs,SAS,122.0,Phoenix Suns,PHO,96.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-11-09,10:00p,New Orleans Pelicans,NOP,87.0,Golden State Warriors,GSW,138.0,0,Chase Center,1,0,0,0,1
+2026-11-10,7:30p,Milwaukee Bucks,MIL,85.0,New York Knicks,NYK,117.0,0,Madison Square Garden (IV),0,0,0,0,1
+2026-11-10,8:00p,Boston Celtics,BOS,123.0,Philadelphia 76ers,PHI,101.0,0,Xfinity Mobile Arena,0,0,0,0,1
+2026-11-10,9:00p,Los Angeles Clippers,LAC,110.0,Phoenix Suns,PHO,133.0,0,Mortgage Matchup Center,0,1,0,0,1
+2026-11-10,9:00p,Miami Heat,MIA,115.0,Utah Jazz,UTA,109.0,0,Delta Center,0,0,0,0,1
+2026-11-10,10:00p,Orlando Magic,ORL,107.0,Sacramento Kings,SAC,100.0,0,Golden 1 Center,0,0,0,0,1
+2026-11-10,11:00p,Oklahoma City Thunder,OKC,103.0,Portland Trail Blazers,POR,123.0,0,Moda Center,0,0,0,0,1
+2026-11-11,7:00p,Washington Wizards,WAS,101.0,Indiana Pacers,IND,114.0,0,Gainbridge Fieldhouse,0,0,0,0,1
+2026-11-11,7:00p,Cleveland Cavaliers,CLE,115.0,New York Knicks,NYK,107.0,0,Madison Square Garden (IV),0,1,0,0,1
+2026-11-11,7:00p,Boston Celtics,BOS,98.0,Toronto Raptors,TOR,93.0,0,Scotiabank Arena,1,0,0,0,1
+2026-11-11,8:00p,San Antonio Spurs,SAS,124.0,Chicago Bulls,CHI,119.0,0,United Center,0,0,0,0,1
+2026-11-11,8:00p,Denver Nuggets,DEN,123.0,Memphis Grizzlies,MEM,118.0,0,FedExForum,0,0,0,0,1
+2026-11-11,8:00p,Los Angeles Lakers,LAL,123.0,Milwaukee Bucks,MIL,112.0,0,Fiserv Forum,0,1,0,0,1
+2026-11-11,8:00p,Brooklyn Nets,BRK,145.0,New Orleans Pelicans,NOP,111.0,0,Smoothie King Center,0,0,0,0,1
+2026-11-11,9:00p,Orlando Magic,ORL,123.0,Utah Jazz,UTA,108.0,0,Delta Center,1,1,0,0,1
+2026-11-11,9:30p,Golden State Warriors,GSW,108.0,Houston Rockets,HOU,115.0,0,Toyota Center,0,0,0,0,1
+2026-11-11,10:00p,Oklahoma City Thunder,OKC,108.0,Portland Trail Blazers,POR,118.0,0,Moda Center,1,1,0,0,1
+2026-11-12,7:00p,Toronto Raptors,TOR,112.0,Philadelphia 76ers,PHI,123.0,0,Xfinity Mobile Arena,1,0,0,0,1
+2026-11-12,7:00p,Detroit Pistons,DET,144.0,Washington Wizards,WAS,140.0,2,Capital One Arena,0,1,0,0,1
+2026-11-12,8:00p,Dallas Mavericks,DAL,94.0,Minnesota Timberwolves,MIN,133.0,0,Target Center,0,0,0,0,1
+2026-11-12,9:00p,Charlotte Hornets,CHO,96.0,Phoenix Suns,PHO,101.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-11-13,7:00p,New York Knicks,NYK,104.0,Indiana Pacers,IND,106.0,0,Gainbridge Fieldhouse,0,0,1,0,1
+2026-11-13,7:00p,Milwaukee Bucks,MIL,99.0,Orlando Magic,ORL,107.0,0,Kia Center,0,0,1,0,1
+2026-11-13,8:00p,Atlanta Hawks,ATL,117.0,Chicago Bulls,CHI,125.0,1,United Center,0,0,1,0,1
+2026-11-13,8:00p,Cleveland Cavaliers,CLE,121.0,Miami Heat,MIA,133.0,0,Kaseya Center,0,0,1,0,1
+2026-11-13,8:00p,Memphis Grizzlies,MEM,142.0,New Orleans Pelicans,NOP,111.0,0,Smoothie King Center,0,0,1,0,1
+2026-11-13,8:30p,Utah Jazz,UTA,118.0,Houston Rockets,HOU,125.0,0,Toyota Center,0,0,1,0,1
+2026-11-13,9:30p,Golden State Warriors,GSW,85.0,San Antonio Spurs,SAS,123.0,0,Frost Bank Center,0,0,1,0,1
+2026-11-13,10:00p,Portland Trail Blazers,POR,120.0,Sacramento Kings,SAC,107.0,0,Golden 1 Center,0,0,1,0,1
+2026-11-13,10:30p,Oklahoma City Thunder,OKC,112.0,Los Angeles Clippers,LAC,113.0,0,Intuit Dome,0,0,1,0,1
+2026-11-14,7:00p,Denver Nuggets,DEN,116.0,New Orleans Pelicans,NOP,108.0,0,Smoothie King Center,0,1,0,0,1
+2026-11-14,7:30p,Dallas Mavericks,DAL,117.0,Cleveland Cavaliers,CLE,127.0,0,Rocket Arena,0,1,0,0,1
+2026-11-14,8:00p,Brooklyn Nets,BRK,110.0,Memphis Grizzlies,MEM,129.0,0,FedExForum,0,1,0,0,1
+2026-11-14,8:00p,Detroit Pistons,DET,117.0,Miami Heat,MIA,137.0,0,Kaseya Center,0,1,0,0,1
+2026-11-14,8:00p,Chicago Bulls,CHI,117.0,Minnesota Timberwolves,MIN,106.0,0,Target Center,1,0,0,0,1
+2026-11-15,1:00p,Indiana Pacers,IND,124.0,Philadelphia 76ers,PHI,131.0,0,Xfinity Mobile Arena,0,0,0,0,1
+2026-11-15,4:00p,Los Angeles Lakers,LAL,131.0,Phoenix Suns,PHO,123.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-11-15,4:30p,Charlotte Hornets,CHO,105.0,Los Angeles Clippers,LAC,113.0,0,Intuit Dome,0,0,0,0,1
+2026-11-15,5:00p,San Antonio Spurs,SAS,110.0,Utah Jazz,UTA,102.0,0,Delta Center,0,0,0,0,1
+2026-11-15,6:00p,Dallas Mavericks,DAL,94.0,Boston Celtics,BOS,131.0,0,TD Garden,1,0,0,0,1
+2026-11-15,6:00p,New York Knicks,NYK,112.0,Toronto Raptors,TOR,108.0,1,Scotiabank Arena,0,0,0,0,1
+2026-11-15,7:00p,Houston Rockets,HOU,147.0,Washington Wizards,WAS,119.0,0,Capital One Arena,0,0,0,0,1
+2026-11-15,8:00p,Atlanta Hawks,ATL,113.0,Milwaukee Bucks,MIL,106.0,0,Fiserv Forum,0,0,0,0,1
+2026-11-15,9:00p,Oklahoma City Thunder,OKC,125.0,Sacramento Kings,SAC,103.0,0,Golden 1 Center,0,0,0,0,1
+2026-11-16,7:00p,Orlando Magic,ORL,115.0,Boston Celtics,BOS,105.0,0,TD Garden,0,1,0,0,1
+2026-11-16,7:00p,Chicago Bulls,CHI,115.0,Cleveland Cavaliers,CLE,126.0,0,Rocket Arena,0,0,0,0,1
+2026-11-16,7:00p,Memphis Grizzlies,MEM,136.0,Washington Wizards,WAS,120.0,0,Capital One Arena,0,1,0,0,1
+2026-11-16,7:30p,Philadelphia 76ers,PHI,135.0,Brooklyn Nets,BRK,123.0,0,Barclays Center,1,0,0,0,1
+2026-11-16,7:30p,Houston Rockets,HOU,110.0,Miami Heat,MIA,128.0,0,Kaseya Center,1,0,0,0,1
+2026-11-16,8:00p,Portland Trail Blazers,POR,98.0,Minnesota Timberwolves,MIN,106.0,0,Target Center,0,0,0,0,1
+2026-11-16,8:00p,Golden State Warriors,GSW,94.0,New Orleans Pelicans,NOP,115.0,0,Smoothie King Center,0,0,0,0,1
+2026-11-16,9:00p,Phoenix Suns,PHO,117.0,Denver Nuggets,DEN,105.0,0,Ball Arena,1,0,0,0,1
+2026-11-17,7:30p,New York Knicks,NYK,111.0,Toronto Raptors,TOR,102.0,0,Scotiabank Arena,0,0,0,0,1
+2026-11-17,8:00p,Portland Trail Blazers,POR,105.0,Minnesota Timberwolves,MIN,106.0,0,Target Center,1,1,0,0,1
+2026-11-17,8:00p,Detroit Pistons,DET,105.0,San Antonio Spurs,SAS,93.0,0,Frost Bank Center,0,0,0,0,1
+2026-11-17,10:30p,Utah Jazz,UTA,132.0,Los Angeles Clippers,LAC,107.0,0,Intuit Dome,0,0,0,0,1
+2026-11-17,11:00p,Charlotte Hornets,CHO,114.0,Los Angeles Lakers,LAL,118.0,1,Crypto.com Arena,0,0,0,0,1
+2026-11-18,7:00p,Memphis Grizzlies,MEM,124.0,Cleveland Cavaliers,CLE,121.0,0,Rocket Arena,0,0,0,0,1
+2026-11-18,7:00p,Houston Rockets,HOU,119.0,Indiana Pacers,IND,104.0,0,Gainbridge Fieldhouse,0,0,0,0,1
+2026-11-18,7:00p,Milwaukee Bucks,MIL,130.0,Miami Heat,MIA,137.0,0,Kaseya Center,0,0,0,0,1
+2026-11-18,7:00p,Philadelphia 76ers,PHI,121.0,Orlando Magic,ORL,116.0,0,Kia Center,0,0,0,0,1
+2026-11-18,7:30p,Chicago Bulls,CHI,137.0,Brooklyn Nets,BRK,107.0,0,Barclays Center,0,0,0,0,1
+2026-11-18,7:30p,Washington Wizards,WAS,103.0,Toronto Raptors,TOR,99.0,0,Scotiabank Arena,0,1,0,0,1
+2026-11-18,8:00p,Golden State Warriors,GSW,94.0,Dallas Mavericks,DAL,116.0,0,American Airlines Center,0,0,0,0,1
+2026-11-18,8:00p,Detroit Pistons,DET,122.0,New Orleans Pelicans,NOP,109.0,0,Smoothie King Center,1,0,0,0,1
+2026-11-18,8:00p,Atlanta Hawks,ATL,117.0,Oklahoma City Thunder,OKC,112.0,0,Paycom Center,0,0,0,0,1
+2026-11-18,9:30p,Boston Celtics,BOS,101.0,Denver Nuggets,DEN,105.0,0,Ball Arena,0,0,0,0,1
+2026-11-18,10:00p,Utah Jazz,UTA,109.0,Los Angeles Lakers,LAL,97.0,0,Crypto.com Arena,1,1,0,0,1
+2026-11-18,10:00p,Phoenix Suns,PHO,128.0,Sacramento Kings,SAC,107.0,0,Golden 1 Center,0,0,0,0,1
+2026-11-19,8:00p,Golden State Warriors,GSW,98.0,Memphis Grizzlies,MEM,126.0,0,FedExForum,1,1,0,0,1
+2026-11-19,8:00p,Portland Trail Blazers,POR,124.0,Milwaukee Bucks,MIL,114.0,0,Fiserv Forum,0,1,0,0,1
+2026-11-19,8:00p,New York Knicks,NYK,102.0,Minnesota Timberwolves,MIN,99.0,0,Target Center,0,0,0,0,1
+2026-11-19,8:00p,Los Angeles Clippers,LAC,112.0,San Antonio Spurs,SAS,124.0,0,Frost Bank Center,0,0,0,0,1
+2026-11-20,7:00p,Charlotte Hornets,CHO,97.0,Atlanta Hawks,ATL,111.0,0,State Farm Arena,0,0,1,0,1
+2026-11-20,7:30p,Orlando Magic,ORL,113.0,Brooklyn Nets,BRK,111.0,0,Barclays Center,0,0,1,0,1
+2026-11-20,7:30p,Indiana Pacers,IND,119.0,Cleveland Cavaliers,CLE,128.0,0,Rocket Arena,0,0,1,0,1
+2026-11-20,7:30p,Toronto Raptors,TOR,105.0,Detroit Pistons,DET,102.0,0,Little Caesars Arena,0,0,1,0,1
+2026-11-20,8:00p,Washington Wizards,WAS,98.0,Chicago Bulls,CHI,94.0,0,United Center,0,0,1,0,1
+2026-11-20,8:00p,New Orleans Pelicans,NOP,120.0,Oklahoma City Thunder,OKC,126.0,0,Paycom Center,0,0,1,0,1
+2026-11-20,9:30p,Phoenix Suns,PHO,111.0,Utah Jazz,UTA,101.0,0,Delta Center,0,0,1,0,1
+2026-11-20,10:00p,Houston Rockets,HOU,124.0,Denver Nuggets,DEN,133.0,0,Ball Arena,0,0,1,0,1
+2026-11-20,10:00p,Sacramento Kings,SAC,104.0,Los Angeles Lakers,LAL,106.0,0,Crypto.com Arena,0,0,1,0,1
+2026-11-21,1:00p,Milwaukee Bucks,MIL,129.0,Philadelphia 76ers,PHI,132.0,0,Xfinity Mobile Arena,0,0,0,0,1
+2026-11-21,7:30p,Portland Trail Blazers,POR,96.0,New York Knicks,NYK,97.0,0,Madison Square Garden (IV),0,0,0,0,1
+2026-11-21,8:00p,Los Angeles Clippers,LAC,100.0,Dallas Mavericks,DAL,110.0,0,American Airlines Center,0,0,0,0,1
+2026-11-21,8:00p,Memphis Grizzlies,MEM,95.0,Minnesota Timberwolves,MIN,104.0,0,Target Center,0,0,0,0,1
+2026-11-21,8:00p,New Orleans Pelicans,NOP,91.0,San Antonio Spurs,SAS,114.0,0,Frost Bank Center,1,0,0,0,1
+2026-11-21,10:00p,Boston Celtics,BOS,96.0,Sacramento Kings,SAC,97.0,0,Golden 1 Center,0,1,0,0,1
+2026-11-22,3:30p,Detroit Pistons,DET,97.0,Atlanta Hawks,ATL,107.0,0,State Farm Arena,0,0,0,0,1
+2026-11-22,6:00p,Oklahoma City Thunder,OKC,113.0,Miami Heat,MIA,123.0,0,Kaseya Center,0,0,0,0,1
+2026-11-22,7:00p,Denver Nuggets,DEN,151.0,Chicago Bulls,CHI,145.0,1,United Center,0,0,0,0,1
+2026-11-22,7:00p,Dallas Mavericks,DAL,116.0,Utah Jazz,UTA,114.0,0,Delta Center,1,0,0,0,1
+2026-11-22,7:00p,Orlando Magic,ORL,96.0,Washington Wizards,WAS,116.0,0,Capital One Arena,0,0,0,0,1
+2026-11-22,8:00p,Indiana Pacers,IND,106.0,New York Knicks,NYK,113.0,0,Madison Square Garden (IV),0,1,0,0,1
+2026-11-22,8:30p,Boston Celtics,BOS,87.0,Golden State Warriors,GSW,88.0,0,Chase Center,1,0,0,0,1
+2026-11-23,7:00p,Memphis Grizzlies,MEM,117.0,Charlotte Hornets,CHO,111.0,0,Spectrum Center,0,0,0,0,1
+2026-11-23,7:00p,Portland Trail Blazers,POR,128.0,Philadelphia 76ers,PHI,111.0,0,Xfinity Mobile Arena,0,0,0,0,1
+2026-11-23,7:30p,Oklahoma City Thunder,OKC,120.0,Indiana Pacers,IND,125.0,0,Gainbridge Fieldhouse,1,1,0,0,1
+2026-11-23,7:30p,Brooklyn Nets,BRK,116.0,Minnesota Timberwolves,MIN,142.0,0,Target Center,0,0,0,0,1
+2026-11-23,7:30p,Milwaukee Bucks,MIL,116.0,Toronto Raptors,TOR,111.0,0,Scotiabank Arena,0,0,0,0,1
+2026-11-23,8:00p,Cleveland Cavaliers,CLE,108.0,Chicago Bulls,CHI,122.0,0,United Center,0,1,0,0,1
+2026-11-23,8:00p,Phoenix Suns,PHO,123.0,New Orleans Pelicans,NOP,119.0,1,Smoothie King Center,0,0,0,0,1
+2026-11-23,8:30p,Los Angeles Clippers,LAC,104.0,Houston Rockets,HOU,116.0,0,Toyota Center,0,0,0,0,1
+2026-11-23,10:00p,Utah Jazz,UTA,94.0,Los Angeles Lakers,LAL,109.0,0,Crypto.com Arena,1,0,0,0,1
+2026-11-23,10:00p,San Antonio Spurs,SAS,123.0,Sacramento Kings,SAC,107.0,0,Golden 1 Center,0,0,0,0,1
+2026-11-24,7:00p,Detroit Pistons,DET,104.0,Orlando Magic,ORL,86.0,0,Kia Center,0,0,1,0,1
+2026-11-24,8:00p,Boston Celtics,BOS,131.0,Washington Wizards,WAS,116.0,0,Capital One Arena,0,0,1,0,1
+2026-11-24,10:00p,Dallas Mavericks,DAL,120.0,Denver Nuggets,DEN,101.0,0,Ball Arena,0,0,1,0,1
+2026-11-25,5:00p,Miami Heat,MIA,104.0,Philadelphia 76ers,PHI,111.0,0,Xfinity Mobile Arena,0,0,1,0,1
+2026-11-25,7:00p,Chicago Bulls,CHI,107.0,Charlotte Hornets,CHO,105.0,0,Spectrum Center,0,0,1,0,1
+2026-11-25,7:30p,Cleveland Cavaliers,CLE,102.0,New York Knicks,NYK,121.0,0,Madison Square Garden (IV),0,0,1,0,1
+2026-11-25,7:30p,Minnesota Timberwolves,MIN,113.0,Oklahoma City Thunder,OKC,106.0,0,Paycom Center,0,0,1,0,1
+2026-11-25,8:00p,Los Angeles Clippers,LAC,97.0,Memphis Grizzlies,MEM,115.0,0,FedExForum,0,0,1,0,1
+2026-11-25,8:00p,Brooklyn Nets,BRK,104.0,Milwaukee Bucks,MIL,97.0,0,Fiserv Forum,0,0,1,0,1
+2026-11-25,8:30p,Phoenix Suns,PHO,104.0,Houston Rockets,HOU,116.0,0,Toyota Center,0,0,1,0,1
+2026-11-25,10:00p,Sacramento Kings,SAC,110.0,Golden State Warriors,GSW,129.0,0,Chase Center,0,0,1,0,1
+2026-11-25,10:00p,San Antonio Spurs,SAS,111.0,Portland Trail Blazers,POR,116.0,0,Moda Center,0,0,1,0,1
+2026-11-27,7:00p,Miami Heat,MIA,108.0,New York Knicks,NYK,105.0,0,Madison Square Garden (IV),0,0,1,0,1
+2026-11-27,7:30p,Milwaukee Bucks,MIL,98.0,Detroit Pistons,DET,113.0,0,Little Caesars Arena,0,0,1,0,1
+2026-11-27,7:30p,Philadelphia 76ers,PHI,111.0,Indiana Pacers,IND,87.0,0,Gainbridge Fieldhouse,0,0,1,0,1
+2026-11-27,7:30p,Brooklyn Nets,BRK,100.0,Toronto Raptors,TOR,124.0,0,Scotiabank Arena,0,0,1,0,1
+2026-11-27,8:00p,Atlanta Hawks,ATL,87.0,Boston Celtics,BOS,86.0,0,TD Garden,0,0,1,0,1
+2026-11-27,8:30p,Memphis Grizzlies,MEM,114.0,Minnesota Timberwolves,MIN,109.0,0,Target Center,0,0,1,0,1
+2026-11-27,9:00p,Dallas Mavericks,DAL,113.0,Phoenix Suns,PHO,109.0,0,Mortgage Matchup Center,0,0,1,0,1
+2026-11-27,9:30p,New Orleans Pelicans,NOP,105.0,Los Angeles Clippers,LAC,104.0,0,Intuit Dome,0,0,1,0,1
+2026-11-27,9:30p,Golden State Warriors,GSW,94.0,Portland Trail Blazers,POR,116.0,0,Moda Center,0,0,1,0,1
+2026-11-27,9:30p,Los Angeles Lakers,LAL,96.0,San Antonio Spurs,SAS,99.0,0,Frost Bank Center,0,0,1,0,1
+2026-11-27,9:30p,Denver Nuggets,DEN,120.0,Utah Jazz,UTA,107.0,0,Delta Center,0,0,1,0,1
+2026-11-28,5:00p,Orlando Magic,ORL,116.0,Washington Wizards,WAS,91.0,0,Capital One Arena,0,0,0,0,1
+2026-11-28,6:00p,Brooklyn Nets,BRK,118.0,Charlotte Hornets,CHO,116.0,0,Spectrum Center,1,0,0,0,1
+2026-11-28,8:00p,Indiana Pacers,IND,107.0,Chicago Bulls,CHI,108.0,0,United Center,1,0,0,0,1
+2026-11-28,8:00p,Oklahoma City Thunder,OKC,111.0,Milwaukee Bucks,MIL,119.0,0,Fiserv Forum,0,1,0,0,1
+2026-11-28,8:30p,Philadelphia 76ers,PHI,93.0,Houston Rockets,HOU,131.0,0,Toyota Center,1,0,0,0,1
+2026-11-29,3:30p,Miami Heat,MIA,124.0,Cleveland Cavaliers,CLE,119.0,0,Rocket Arena,0,0,0,0,1
+2026-11-29,4:00p,Los Angeles Lakers,LAL,103.0,Memphis Grizzlies,MEM,95.0,0,FedExForum,0,0,0,0,1
+2026-11-29,4:00p,Boston Celtics,BOS,105.0,San Antonio Spurs,SAS,126.0,0,Frost Bank Center,0,0,0,0,1
+2026-11-29,5:00p,Phoenix Suns,PHO,105.0,Utah Jazz,UTA,112.0,0,Delta Center,0,0,0,0,1
+2026-11-29,6:00p,Orlando Magic,ORL,108.0,Detroit Pistons,DET,101.0,0,Little Caesars Arena,1,0,0,0,1
+2026-11-29,6:00p,Atlanta Hawks,ATL,132.0,New York Knicks,NYK,108.0,0,Madison Square Garden (IV),0,0,0,0,1
+2026-11-29,6:00p,New Orleans Pelicans,NOP,109.0,Portland Trail Blazers,POR,112.0,0,Moda Center,0,0,0,0,1
+2026-11-29,6:00p,Denver Nuggets,DEN,105.0,Toronto Raptors,TOR,118.0,0,Scotiabank Arena,0,0,0,0,1
+2026-11-29,8:30p,Los Angeles Clippers,LAC,103.0,Golden State Warriors,GSW,105.0,0,Chase Center,0,0,0,0,1
+2026-11-29,9:00p,Minnesota Timberwolves,MIN,116.0,Sacramento Kings,SAC,98.0,0,Golden 1 Center,0,0,0,0,1
+2026-11-30,7:00p,Washington Wizards,WAS,103.0,Charlotte Hornets,CHO,115.0,0,Spectrum Center,0,0,0,0,1
+2026-11-30,7:00p,Denver Nuggets,DEN,99.0,Detroit Pistons,DET,112.0,0,Little Caesars Arena,1,1,0,0,1
+2026-11-30,7:30p,Oklahoma City Thunder,OKC,109.0,Brooklyn Nets,BRK,101.0,0,Barclays Center,0,0,0,0,1
+2026-11-30,7:30p,Los Angeles Lakers,LAL,105.0,Houston Rockets,HOU,110.0,0,Toyota Center,1,0,0,0,1
+2026-11-30,8:00p,Boston Celtics,BOS,125.0,Dallas Mavericks,DAL,101.0,0,American Airlines Center,1,0,0,0,1
+2026-11-30,8:00p,San Antonio Spurs,SAS,125.0,Milwaukee Bucks,MIL,132.0,0,Fiserv Forum,1,0,0,0,1
+2026-11-30,10:00p,New Orleans Pelicans,NOP,113.0,Sacramento Kings,SAC,105.0,0,Golden 1 Center,1,1,0,0,1
+2026-12-01,7:00p,Indiana Pacers,IND,124.0,Cleveland Cavaliers,CLE,107.0,0,Rocket Arena,0,0,0,0,1
+2026-12-01,7:00p,Memphis Grizzlies,MEM,97.0,Philadelphia 76ers,PHI,103.0,0,Xfinity Mobile Arena,0,0,0,0,1
+2026-12-01,7:30p,Atlanta Hawks,ATL,100.0,Miami Heat,MIA,105.0,0,Kaseya Center,0,0,0,0,1
+2026-12-01,8:00p,New York Knicks,NYK,117.0,Chicago Bulls,CHI,123.0,0,United Center,0,0,0,0,1
+2026-12-01,8:30p,Toronto Raptors,TOR,114.0,Houston Rockets,HOU,119.0,0,Toyota Center,0,1,0,0,1
+2026-12-01,9:00p,Los Angeles Clippers,LAC,104.0,Phoenix Suns,PHO,94.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-12-01,10:00p,Utah Jazz,UTA,114.0,Golden State Warriors,GSW,110.0,0,Chase Center,0,0,0,0,1
+2026-12-01,11:00p,Minnesota Timberwolves,MIN,113.0,Portland Trail Blazers,POR,104.0,0,Moda Center,0,0,0,0,1
+2026-12-02,7:00p,Memphis Grizzlies,MEM,89.0,Detroit Pistons,DET,97.0,0,Little Caesars Arena,1,0,0,0,1
+2026-12-02,7:00p,Denver Nuggets,DEN,103.0,Philadelphia 76ers,PHI,119.0,0,Xfinity Mobile Arena,0,1,0,0,1
+2026-12-02,7:30p,Charlotte Hornets,CHO,99.0,Boston Celtics,BOS,105.0,0,TD Garden,0,0,0,0,1
+2026-12-02,8:00p,Indiana Pacers,IND,127.0,Atlanta Hawks,ATL,119.0,0,State Farm Arena,1,1,0,0,1
+2026-12-02,8:00p,Orlando Magic,ORL,104.0,Dallas Mavericks,DAL,96.0,0,American Airlines Center,0,0,0,0,1
+2026-12-02,8:00p,New York Knicks,NYK,103.0,Milwaukee Bucks,MIL,114.0,0,Fiserv Forum,1,0,0,0,1
+2026-12-02,8:00p,Los Angeles Lakers,LAL,129.0,New Orleans Pelicans,NOP,123.0,0,Smoothie King Center,0,0,0,0,1
+2026-12-02,8:00p,Brooklyn Nets,BRK,119.0,Oklahoma City Thunder,OKC,111.0,0,Paycom Center,0,0,0,0,1
+2026-12-02,8:00p,Toronto Raptors,TOR,109.0,San Antonio Spurs,SAS,120.0,0,Frost Bank Center,1,0,0,0,1
+2026-12-02,9:00p,Sacramento Kings,SAC,101.0,Phoenix Suns,PHO,116.0,0,Mortgage Matchup Center,0,1,0,0,1
+2026-12-02,10:30p,Minnesota Timberwolves,MIN,124.0,Los Angeles Clippers,LAC,122.0,0,Intuit Dome,1,1,0,0,1
+2026-12-03,7:30p,Washington Wizards,WAS,121.0,Miami Heat,MIA,125.0,0,Kaseya Center,0,0,0,0,1
+2026-12-03,8:00p,Cleveland Cavaliers,CLE,116.0,Chicago Bulls,CHI,104.0,0,United Center,0,0,0,0,1
+2026-12-03,10:00p,Utah Jazz,UTA,109.0,Portland Trail Blazers,POR,118.0,0,Moda Center,0,0,0,0,1
+2026-12-04,7:00p,Philadelphia 76ers,PHI,98.0,Atlanta Hawks,ATL,107.0,0,State Farm Arena,0,0,1,0,1
+2026-12-04,9:30p,San Antonio Spurs,SAS,129.0,Dallas Mavericks,DAL,122.0,0,American Airlines Center,0,0,1,0,1
+2026-12-05,7:30p,Boston Celtics,BOS,117.0,Detroit Pistons,DET,103.0,0,Little Caesars Arena,0,0,1,0,1
+2026-12-05,10:00p,Memphis Grizzlies,MEM,102.0,Portland Trail Blazers,POR,88.0,0,Moda Center,0,0,1,0,1
+2026-12-06,3:30p,Phoenix Suns,PHO,110.0,Houston Rockets,HOU,121.0,0,Toyota Center,0,0,0,0,1
+2026-12-06,5:00p,Milwaukee Bucks,MIL,109.0,Utah Jazz,UTA,136.0,0,Delta Center,0,0,0,0,1
+2026-12-06,6:00p,Orlando Magic,ORL,118.0,Cleveland Cavaliers,CLE,105.0,0,Rocket Arena,0,0,0,0,1
+2026-12-06,6:00p,Washington Wizards,WAS,115.0,New York Knicks,NYK,112.0,0,Madison Square Garden (IV),0,0,0,0,1
+2026-12-06,7:00p,Los Angeles Clippers,LAC,104.0,Minnesota Timberwolves,MIN,105.0,0,Target Center,0,0,0,0,1
+2026-12-06,7:00p,Los Angeles Lakers,LAL,117.0,Oklahoma City Thunder,OKC,113.0,0,Paycom Center,0,0,0,0,1
+2026-12-06,9:00p,Sacramento Kings,SAC,102.0,Denver Nuggets,DEN,115.0,0,Ball Arena,0,0,0,0,1
+2026-12-07,7:00p,Miami Heat,MIA,110.0,Indiana Pacers,IND,138.0,0,Gainbridge Fieldhouse,0,0,0,0,1
+2026-12-07,7:30p,Charlotte Hornets,CHO,111.0,Toronto Raptors,TOR,117.0,0,Scotiabank Arena,0,0,0,0,1
+2026-12-07,8:00p,Brooklyn Nets,BRK,118.0,Chicago Bulls,CHI,91.0,0,United Center,0,0,0,0,1
+2026-12-07,8:00p,Golden State Warriors,GSW,120.0,New Orleans Pelicans,NOP,119.0,0,Smoothie King Center,0,0,0,0,1
+2026-12-08,7:00p,Boston Celtics,BOS,111.0,Atlanta Hawks,ATL,97.0,0,State Farm Arena,0,0,1,0,1
+2026-12-08,9:30p,San Antonio Spurs,SAS,109.0,Memphis Grizzlies,MEM,91.0,0,FedExForum,0,0,1,0,1
+2026-12-10,7:00p,New York Knicks,NYK,114.0,Charlotte Hornets,CHO,103.0,0,Spectrum Center,0,0,0,0,1
+2026-12-10,7:00p,Chicago Bulls,CHI,106.0,Orlando Magic,ORL,101.0,0,Kia Center,0,0,0,0,1
+2026-12-10,7:00p,Detroit Pistons,DET,110.0,Philadelphia 76ers,PHI,93.0,0,Xfinity Mobile Arena,0,0,0,0,1
+2026-12-10,7:00p,Indiana Pacers,IND,105.0,Washington Wizards,WAS,106.0,0,Capital One Arena,0,0,0,0,1
+2026-12-10,7:30p,New Orleans Pelicans,NOP,116.0,Brooklyn Nets,BRK,121.0,1,Barclays Center,0,0,0,0,1
+2026-12-10,7:30p,Cleveland Cavaliers,CLE,89.0,Miami Heat,MIA,139.0,0,Kaseya Center,0,0,0,0,1
+2026-12-10,8:00p,Portland Trail Blazers,POR,95.0,Dallas Mavericks,DAL,129.0,0,American Airlines Center,0,0,0,0,1
+2026-12-10,8:00p,Toronto Raptors,TOR,130.0,Milwaukee Bucks,MIL,119.0,0,Fiserv Forum,0,0,0,0,1
+2026-12-10,9:00p,Oklahoma City Thunder,OKC,123.0,Phoenix Suns,PHO,104.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-12-10,10:00p,Denver Nuggets,DEN,117.0,Golden State Warriors,GSW,142.0,0,Chase Center,0,0,0,0,1
+2026-12-10,10:00p,Utah Jazz,UTA,120.0,Los Angeles Lakers,LAL,119.0,0,Crypto.com Arena,0,0,0,0,1
+2026-12-10,10:00p,Minnesota Timberwolves,MIN,106.0,Sacramento Kings,SAC,109.0,0,Golden 1 Center,0,0,0,0,1
+2026-12-10,10:30p,Houston Rockets,HOU,127.0,Los Angeles Clippers,LAC,113.0,0,Intuit Dome,0,0,0,0,1
+2026-12-11,8:00p,San Antonio Spurs,SAS,84.0,Boston Celtics,BOS,94.0,0,Hinkle Fieldhouse,0,0,1,0,1
+2026-12-12,5:00p,Milwaukee Bucks,MIL,103.0,Memphis Grizzlies,MEM,136.0,0,FedExForum,0,0,0,0,1
+2026-12-12,7:00p,Charlotte Hornets,CHO,96.0,Washington Wizards,WAS,90.0,0,Capital One Arena,0,0,0,0,1
+2026-12-12,7:30p,Orlando Magic,ORL,118.0,Philadelphia 76ers,PHI,100.0,0,Xfinity Mobile Arena,0,0,0,0,1
+2026-12-12,8:00p,Golden State Warriors,GSW,116.0,Cleveland Cavaliers,CLE,106.0,0,Rocket Arena,0,0,0,0,1
+2026-12-12,8:30p,New York Knicks,NYK,98.0,Miami Heat,MIA,104.0,0,Kaseya Center,0,0,0,0,1
+2026-12-12,9:00p,Minnesota Timberwolves,MIN,131.0,Phoenix Suns,PHO,119.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-12-12,9:30p,Denver Nuggets,DEN,137.0,Utah Jazz,UTA,123.0,0,Delta Center,0,0,0,0,1
+2026-12-12,10:00p,Atlanta Hawks,ATL,121.0,Portland Trail Blazers,POR,114.0,0,Moda Center,0,0,0,0,1
+2026-12-13,3:00p,Boston Celtics,BOS,115.0,Brooklyn Nets,BRK,105.0,0,Barclays Center,0,0,0,0,1
+2026-12-13,3:30p,Toronto Raptors,TOR,110.0,Oklahoma City Thunder,OKC,116.0,0,Paycom Center,0,0,0,0,1
+2026-12-13,5:00p,Detroit Pistons,DET,108.0,Indiana Pacers,IND,122.0,0,Gainbridge Fieldhouse,0,0,0,0,1
+2026-12-13,6:00p,Houston Rockets,HOU,107.0,Chicago Bulls,CHI,115.0,0,United Center,0,0,0,0,1
+2026-12-13,7:00p,Los Angeles Clippers,LAC,106.0,San Antonio Spurs,SAS,111.0,1,Frost Bank Center,0,0,0,0,1
+2026-12-13,9:00p,New Orleans Pelicans,NOP,122.0,Sacramento Kings,SAC,110.0,0,Golden 1 Center,0,0,0,0,1
+2026-12-14,7:00p,Toronto Raptors,TOR,99.0,Charlotte Hornets,CHO,110.0,0,Spectrum Center,1,0,0,0,1
+2026-12-14,7:00p,Brooklyn Nets,BRK,108.0,Detroit Pistons,DET,106.0,0,Little Caesars Arena,1,1,0,0,1
+2026-12-14,7:00p,Philadelphia 76ers,PHI,101.0,Orlando Magic,ORL,133.0,0,Kia Center,0,0,0,0,1
+2026-12-14,7:30p,Washington Wizards,WAS,103.0,Boston Celtics,BOS,134.0,0,TD Garden,0,1,0,0,1
+2026-12-14,8:00p,Miami Heat,MIA,125.0,Chicago Bulls,CHI,120.0,0,United Center,0,1,0,0,1
+2026-12-14,8:00p,Milwaukee Bucks,MIL,104.0,Dallas Mavericks,DAL,119.0,0,American Airlines Center,0,0,0,0,1
+2026-12-14,8:00p,Golden State Warriors,GSW,129.0,Memphis Grizzlies,MEM,135.0,0,FedExForum,0,0,0,0,1
+2026-12-14,8:30p,New York Knicks,NYK,113.0,Houston Rockets,HOU,107.0,0,Toyota Center,0,1,0,0,1
+2026-12-14,9:00p,Atlanta Hawks,ATL,106.0,Phoenix Suns,PHO,124.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-12-14,9:00p,Minnesota Timberwolves,MIN,119.0,Utah Jazz,UTA,115.0,0,Delta Center,0,0,0,0,1
+2026-12-14,10:00p,New Orleans Pelicans,NOP,103.0,Los Angeles Lakers,LAL,111.0,0,Crypto.com Arena,1,0,0,0,1
+2026-12-15,8:00p,San Antonio Spurs,SAS,117.0,Cleveland Cavaliers,CLE,113.0,0,Rocket Arena,0,0,0,0,1
+2026-12-15,11:00p,Denver Nuggets,DEN,120.0,Portland Trail Blazers,POR,111.0,0,Moda Center,0,0,0,0,1
+2026-12-16,7:00p,Washington Wizards,WAS,114.0,Boston Celtics,BOS,119.0,0,TD Garden,0,0,0,0,1
+2026-12-16,7:00p,Los Angeles Clippers,LAC,86.0,Charlotte Hornets,CHO,109.0,0,Spectrum Center,0,0,0,0,1
+2026-12-16,7:00p,Phoenix Suns,PHO,120.0,Detroit Pistons,DET,108.0,0,Little Caesars Arena,0,0,0,0,1
+2026-12-16,7:00p,Golden State Warriors,GSW,106.0,Indiana Pacers,IND,129.0,0,Gainbridge Fieldhouse,0,0,0,0,1
+2026-12-16,7:00p,Cleveland Cavaliers,CLE,130.0,Orlando Magic,ORL,112.0,0,Kia Center,1,0,0,0,1
+2026-12-16,7:30p,Dallas Mavericks,DAL,124.0,Brooklyn Nets,BRK,118.0,0,Barclays Center,0,0,0,0,1
+2026-12-16,7:30p,San Antonio Spurs,SAS,106.0,Toronto Raptors,TOR,93.0,0,Scotiabank Arena,1,0,0,0,1
+2026-12-16,8:00p,Utah Jazz,UTA,96.0,Chicago Bulls,CHI,131.0,0,United Center,0,0,0,0,1
+2026-12-16,8:00p,Miami Heat,MIA,106.0,Memphis Grizzlies,MEM,113.0,0,FedExForum,0,0,0,0,1
+2026-12-16,8:00p,New York Knicks,NYK,114.0,New Orleans Pelicans,NOP,113.0,0,Smoothie King Center,0,0,0,0,1
+2026-12-16,8:00p,Sacramento Kings,SAC,102.0,Oklahoma City Thunder,OKC,113.0,0,Paycom Center,0,0,0,0,1
+2026-12-16,8:30p,Milwaukee Bucks,MIL,111.0,Houston Rockets,HOU,122.0,0,Toyota Center,0,0,0,0,1
+2026-12-16,9:30p,Los Angeles Lakers,LAL,121.0,Minnesota Timberwolves,MIN,118.0,0,Target Center,0,0,0,0,1
+2026-12-17,7:00p,Portland Trail Blazers,POR,108.0,Indiana Pacers,IND,100.0,0,Gainbridge Fieldhouse,0,1,0,0,1
+2026-12-17,7:00p,Dallas Mavericks,DAL,108.0,Philadelphia 76ers,PHI,111.0,0,Xfinity Mobile Arena,1,0,0,0,1
+2026-12-17,9:00p,Atlanta Hawks,ATL,122.0,Denver Nuggets,DEN,115.0,0,Ball Arena,0,0,0,0,1
+2026-12-18,7:00p,Oklahoma City Thunder,OKC,109.0,Charlotte Hornets,CHO,121.0,0,Spectrum Center,0,0,0,0,1
+2026-12-18,7:00p,Golden State Warriors,GSW,112.0,Toronto Raptors,TOR,115.0,0,Scotiabank Arena,0,0,0,0,1
+2026-12-18,7:00p,New York Knicks,NYK,105.0,Washington Wizards,WAS,108.0,0,Capital One Arena,0,0,0,0,1
+2026-12-18,7:30p,Utah Jazz,UTA,129.0,Boston Celtics,BOS,144.0,0,TD Garden,0,0,0,0,1
+2026-12-18,7:30p,Orlando Magic,ORL,101.0,Brooklyn Nets,BRK,97.0,0,Barclays Center,0,0,0,0,1
+2026-12-18,7:30p,Cleveland Cavaliers,CLE,109.0,Detroit Pistons,DET,118.0,0,Little Caesars Arena,0,0,0,0,1
+2026-12-18,8:00p,Houston Rockets,HOU,131.0,Memphis Grizzlies,MEM,104.0,0,FedExForum,0,0,0,0,1
+2026-12-18,8:00p,Los Angeles Clippers,LAC,106.0,Miami Heat,MIA,117.0,0,Kaseya Center,0,0,0,0,1
+2026-12-18,8:00p,Phoenix Suns,PHO,119.0,Milwaukee Bucks,MIL,113.0,0,Fiserv Forum,0,0,0,0,1
+2026-12-18,8:00p,Los Angeles Lakers,LAL,131.0,Minnesota Timberwolves,MIN,116.0,0,Target Center,0,0,0,0,1
+2026-12-18,8:00p,Sacramento Kings,SAC,123.0,New Orleans Pelicans,NOP,112.0,0,Smoothie King Center,0,0,0,0,1
+2026-12-18,8:00p,Chicago Bulls,CHI,111.0,San Antonio Spurs,SAS,107.0,0,Frost Bank Center,0,0,0,0,1
+2026-12-19,6:00p,Portland Trail Blazers,POR,119.0,Charlotte Hornets,CHO,108.0,1,Spectrum Center,0,1,0,0,1
+2026-12-19,7:00p,Orlando Magic,ORL,91.0,Atlanta Hawks,ATL,99.0,0,State Farm Arena,1,0,0,0,1
+2026-12-19,8:00p,Chicago Bulls,CHI,107.0,Dallas Mavericks,DAL,128.0,0,American Airlines Center,1,0,0,0,1
+2026-12-19,9:00p,Los Angeles Lakers,LAL,114.0,Denver Nuggets,DEN,106.0,0,Ball Arena,1,0,0,0,1
+2026-12-20,3:00p,Washington Wizards,WAS,102.0,Brooklyn Nets,BRK,105.0,0,Barclays Center,0,0,0,0,1
+2026-12-20,3:30p,Houston Rockets,HOU,106.0,Toronto Raptors,TOR,108.0,0,Scotiabank Arena,0,0,0,0,1
+2026-12-20,4:00p,Phoenix Suns,PHO,105.0,Memphis Grizzlies,MEM,96.0,0,FedExForum,0,0,0,0,1
+2026-12-20,6:00p,Utah Jazz,UTA,115.0,Cleveland Cavaliers,CLE,119.0,0,Rocket Arena,0,0,0,0,1
+2026-12-20,6:00p,Sacramento Kings,SAC,107.0,Miami Heat,MIA,119.0,0,Kaseya Center,0,0,0,0,1
+2026-12-20,7:00p,Oklahoma City Thunder,OKC,120.0,Atlanta Hawks,ATL,110.0,0,State Farm Arena,0,1,0,0,1
+2026-12-20,7:00p,San Antonio Spurs,SAS,109.0,New Orleans Pelicans,NOP,96.0,0,Smoothie King Center,0,0,0,0,1
+2026-12-20,8:00p,Detroit Pistons,DET,115.0,Boston Celtics,BOS,118.0,0,TD Garden,0,0,0,0,1
+2026-12-20,8:00p,Golden State Warriors,GSW,116.0,Milwaukee Bucks,MIL,101.0,0,Fiserv Forum,0,0,0,0,1
+2026-12-20,10:00p,Indiana Pacers,IND,132.0,Los Angeles Clippers,LAC,124.0,0,Intuit Dome,0,0,0,0,1
+2026-12-21,7:00p,Philadelphia 76ers,PHI,96.0,Charlotte Hornets,CHO,107.0,0,Spectrum Center,0,0,0,0,1
+2026-12-21,7:00p,New York Knicks,NYK,100.0,Cleveland Cavaliers,CLE,107.0,0,Rocket Arena,0,1,0,0,1
+2026-12-21,7:00p,Sacramento Kings,SAC,103.0,Orlando Magic,ORL,136.0,0,Kia Center,1,0,0,0,1
+2026-12-21,7:30p,Portland Trail Blazers,POR,95.0,Brooklyn Nets,BRK,112.0,0,Barclays Center,0,1,0,0,1
+2026-12-21,7:30p,Chicago Bulls,CHI,122.0,Miami Heat,MIA,128.0,0,Kaseya Center,0,1,0,0,1
+2026-12-21,8:00p,Phoenix Suns,PHO,119.0,Minnesota Timberwolves,MIN,113.0,0,Target Center,1,0,0,0,1
+2026-12-21,8:00p,Memphis Grizzlies,MEM,102.0,New Orleans Pelicans,NOP,90.0,0,Smoothie King Center,1,1,0,0,1
+2026-12-21,8:00p,Milwaukee Bucks,MIL,103.0,San Antonio Spurs,SAS,118.0,0,Frost Bank Center,1,1,0,0,1
+2026-12-21,10:00p,Indiana Pacers,IND,108.0,Los Angeles Lakers,LAL,109.0,0,Crypto.com Arena,1,0,0,0,1
+2026-12-21,10:30p,Denver Nuggets,DEN,126.0,Los Angeles Clippers,LAC,88.0,0,Intuit Dome,0,1,0,0,1
+2026-12-22,7:00p,Toronto Raptors,TOR,102.0,Washington Wizards,WAS,109.0,0,Capital One Arena,0,0,0,0,1
+2026-12-22,8:00p,Detroit Pistons,DET,127.0,Oklahoma City Thunder,OKC,117.0,0,Paycom Center,0,0,0,0,1
+2026-12-22,10:30p,Dallas Mavericks,DAL,128.0,Golden State Warriors,GSW,118.0,0,Chase Center,0,0,0,0,1
+2026-12-23,7:00p,Detroit Pistons,DET,102.0,Atlanta Hawks,ATL,129.0,0,State Farm Arena,1,0,0,0,1
+2026-12-23,7:00p,Charlotte Hornets,CHO,129.0,Orlando Magic,ORL,114.0,0,Kia Center,0,0,0,0,1
+2026-12-23,7:00p,Cleveland Cavaliers,CLE,125.0,Washington Wizards,WAS,112.0,0,Capital One Arena,0,1,0,0,1
+2026-12-23,7:30p,Portland Trail Blazers,POR,104.0,Boston Celtics,BOS,107.0,1,TD Garden,0,0,0,0,1
+2026-12-23,7:30p,San Antonio Spurs,SAS,94.0,Brooklyn Nets,BRK,90.0,0,Barclays Center,0,0,0,0,1
+2026-12-23,7:30p,Chicago Bulls,CHI,143.0,Miami Heat,MIA,110.0,0,Kaseya Center,0,0,0,0,1
+2026-12-23,7:30p,Utah Jazz,UTA,127.0,New York Knicks,NYK,114.0,0,Madison Square Garden (IV),0,0,0,0,1
+2026-12-23,7:30p,Houston Rockets,HOU,124.0,Philadelphia 76ers,PHI,97.0,0,Xfinity Mobile Arena,0,0,0,0,1
+2026-12-23,8:00p,Toronto Raptors,TOR,104.0,Memphis Grizzlies,MEM,141.0,0,FedExForum,1,0,0,0,1
+2026-12-23,8:00p,Minnesota Timberwolves,MIN,104.0,Milwaukee Bucks,MIL,96.0,0,Fiserv Forum,0,0,0,0,1
+2026-12-23,8:00p,Oklahoma City Thunder,OKC,108.0,New Orleans Pelicans,NOP,98.0,0,Smoothie King Center,1,0,0,0,1
+2026-12-23,9:00p,Indiana Pacers,IND,111.0,Phoenix Suns,PHO,82.0,0,Mortgage Matchup Center,0,0,0,0,1
+2026-12-23,10:00p,Denver Nuggets,DEN,132.0,Los Angeles Lakers,LAL,110.0,0,Crypto.com Arena,0,0,0,0,1
+2026-12-23,10:00p,Dallas Mavericks,DAL,117.0,Sacramento Kings,SAC,111.0,0,Golden 1 Center,1,0,0,0,1
+2026-12-23,10:30p,Golden State Warriors,GSW,109.0,Los Angeles Clippers,LAC,114.0,0,Intuit Dome,1,0,0,0,1
+2026-12-25,12:00p,San Antonio Spurs,SAS,93.0,New York Knicks,NYK,91.0,0,Madison Square Garden (IV),0,0,0,0,1
+2026-12-25,2:30p,Miami Heat,MIA,85.0,Boston Celtics,BOS,131.0,0,TD Garden,0,0,0,0,1
+2026-12-25,5:00p,Philadelphia 76ers,PHI,126.0,Los Angeles Lakers,LAL,104.0,0,Crypto.com Arena,0,0,0,0,1
+2026-12-25,8:00p,Oklahoma City Thunder,OKC,114.0,Minnesota Timberwolves,MIN,107.0,0,Target Center,0,0,0,0,1
+2026-12-25,10:30p,Denver Nuggets,DEN,116.0,Golden State Warriors,GSW,108.0,0,Chase Center,0,0,0,0,1
+2026-12-26,1:00p,Portland Trail Blazers,POR,113.0,Washington Wizards,WAS,123.0,0,Capital One Arena,0,0,0,0,1
+2026-12-26,3:30p,Charlotte Hornets,CHO,111.0,Atlanta Hawks,ATL,107.0,0,State Farm Arena,0,0,0,0,1
+2026-12-26,5:00p,Indiana Pacers,IND,118.0,Utah Jazz,UTA,114.0,0,Delta Center,0,0,0,0,1
+2026-12-26,6:00p,New Orleans Pelicans,NOP,110.0,Brooklyn Nets,BRK,113.0,0,Barclays Center,0,0,0,0,1
+2026-12-26,7:00p,Toronto Raptors,TOR,84.0,Orlando Magic,ORL,94.0,0,Kia Center,0,0,0,0,1
+2026-12-26,8:00p,Detroit Pistons,DET,115.0,Chicago Bulls,CHI,106.0,0,United Center,0,0,0,0,1
+2026-12-26,8:00p,Phoenix Suns,PHO,109.0,Dallas Mavericks,DAL,117.0,0,American Airlines Center,0,0,0,0,1
+2026-12-26,10:30p,Memphis Grizzlies,MEM,122.0,Los Angeles Clippers,LAC,100.0,0,Intuit Dome,0,0,0,0,1
+2026-12-27,3:30p,Oklahoma City Thunder,OKC,119.0,Houston Rockets,HOU,102.0,0,Toyota Center,0,0,0,0,1
+2026-12-27,6:00p,Washington Wizards,WAS,104.0,Cleveland Cavaliers,CLE,123.0,0,Rocket Arena,1,0,0,0,1
+2026-12-27,6:00p,Charlotte Hornets,CHO,129.0,Miami Heat,MIA,123.0,0,Kaseya Center,1,0,0,0,1
+2026-12-27,6:00p,Brooklyn Nets,BRK,106.0,New York Knicks,NYK,115.0,0,Madison Square Garden (IV),1,0,0,0,1
+2026-12-27,6:00p,Milwaukee Bucks,MIL,92.0,Orlando Magic,ORL,113.0,0,Kia Center,0,1,0,0,1
+2026-12-27,6:00p,Utah Jazz,UTA,122.0,Sacramento Kings,SAC,117.0,0,Golden 1 Center,1,0,0,0,1
+2026-12-27,7:00p,Portland Trail Blazers,POR,97.0,Detroit Pistons,DET,104.0,0,Little Caesars Arena,1,1,0,0,1
+2026-12-27,7:00p,Atlanta Hawks,ATL,96.0,San Antonio Spurs,SAS,132.0,0,Frost Bank Center,1,0,0,0,1
+2026-12-27,8:00p,Indiana Pacers,IND,102.0,Denver Nuggets,DEN,125.0,0,Ball Arena,1,0,0,0,1
+2026-12-27,8:30p,Minnesota Timberwolves,MIN,104.0,Golden State Warriors,GSW,105.0,0,Chase Center,0,0,0,0,1
+2026-12-27,9:00p,Philadelphia 76ers,PHI,119.0,Los Angeles Clippers,LAC,117.0,0,Intuit Dome,0,1,0,0,1
+2026-12-27,9:00p,Memphis Grizzlies,MEM,98.0,Los Angeles Lakers,LAL,110.0,0,Crypto.com Arena,1,0,0,0,1
+2026-12-28,7:30p,New Orleans Pelicans,NOP,95.0,Toronto Raptors,TOR,108.0,0,Scotiabank Arena,0,0,0,0,1
+2026-12-28,8:00p,Cleveland Cavaliers,CLE,120.0,Boston Celtics,BOS,134.0,0,TD Garden,1,0,0,0,1
+2026-12-28,9:00p,Golden State Warriors,GSW,107.0,Phoenix Suns,PHO,110.0,0,Mortgage Matchup Center,1,0,0,0,1
+2026-12-28,10:30p,Minnesota Timberwolves,MIN,113.0,Denver Nuggets,DEN,101.0,0,Ball Arena,1,1,0,0,1
+2026-12-29,7:00p,Chicago Bulls,CHI,111.0,Atlanta Hawks,ATL,112.0,0,State Farm Arena,0,0,0,0,1
+2026-12-29,7:00p,Orlando Magic,ORL,79.0,Charlotte Hornets,CHO,102.0,0,Spectrum Center,0,0,0,0,1
+2026-12-29,7:00p,Los Angeles Clippers,LAC,118.0,Indiana Pacers,IND,120.0,0,Gainbridge Fieldhouse,0,0,0,0,1
+2026-12-29,8:00p,Miami Heat,MIA,99.0,Dallas Mavericks,DAL,115.0,0,American Airlines Center,0,0,0,0,1
+2026-12-29,8:00p,San Antonio Spurs,SAS,123.0,Memphis Grizzlies,MEM,104.0,0,FedExForum,0,0,0,0,1
+2026-12-29,8:00p,Milwaukee Bucks,MIL,104.0,Oklahoma City Thunder,OKC,116.0,0,Paycom Center,0,0,0,0,1
+2026-12-29,10:00p,Brooklyn Nets,BRK,118.0,Portland Trail Blazers,POR,132.0,0,Moda Center,0,0,0,0,1
+2026-12-29,10:00p,Philadelphia 76ers,PHI,128.0,Sacramento Kings,SAC,85.0,0,Golden 1 Center,0,0,0,0,1
+2026-12-29,10:30p,Houston Rockets,HOU,113.0,Los Angeles Lakers,LAL,131.0,0,Crypto.com Arena,0,0,0,0,1
+2026-12-30,7:00p,New Orleans Pelicans,NOP,97.0,Detroit Pistons,DET,115.0,0,Little Caesars Arena,0,0,0,0,1
+2026-12-30,7:30p,Washington Wizards,WAS,100.0,Toronto Raptors,TOR,113.0,0,Scotiabank Arena,0,0,0,0,1
+2026-12-30,8:00p,Boston Celtics,BOS,115.0,Chicago Bulls,CHI,100.0,0,United Center,0,1,0,0,1
+2026-12-30,9:00p,Philadelphia 76ers,PHI,117.0,Phoenix Suns,PHO,123.0,0,Mortgage Matchup Center,1,0,0,0,1
+2026-12-30,9:00p,New York Knicks,NYK,115.0,Utah Jazz,UTA,111.0,0,Delta Center,0,0,0,0,1
+2026-12-30,10:00p,Houston Rockets,HOU,105.0,Golden State Warriors,GSW,106.0,0,Chase Center,1,0,0,0,1
 2026-12-31,1:00p,San Antonio Spurs,SAS,,Charlotte Hornets,CHO,,0,Spectrum Center,0,0,0,0,0
 2026-12-31,3:00p,Milwaukee Bucks,MIL,,Atlanta Hawks,ATL,,0,State Farm Arena,0,0,0,0,0
 2026-12-31,3:00p,Los Angeles Clippers,LAC,,Cleveland Cavaliers,CLE,,0,Rocket Arena,0,0,0,0,0
